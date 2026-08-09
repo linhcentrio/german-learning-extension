@@ -1,0 +1,106 @@
+{
+    "manifest_version": 3,
+    "name": "DeutschMeister — Luyện Tiếng Đức Toàn Diện",
+    "version": "1.0.0",
+    "description": "Extension luyện Nghe-Nói-Đọc-Viết tiếng Đức cho người Việt. Phiên âm thuần Việt, dịch nghĩa, TTS/STT, flashcard, ngữ pháp.",
+    "permissions": [
+        "activeTab",
+        "scripting",
+        "storage",
+        "sidePanel",
+        "tts",
+        "cookies",
+        "tabs",
+        "identity",
+        "contextMenus",
+        "declarativeNetRequest",
+        "nativeMessaging"
+    ],
+    "host_permissions": [
+        "https://gemini.google.com/*",
+        "https://*.google.com/*",
+        "https://generativelanguage.googleapis.com/*",
+        "https://texttospeech.googleapis.com/*",
+        "https://api.openai.com/*",
+        "https://auth0.openai.com/*",
+        "<all_urls>"
+    ],
+    "action": {
+        "default_popup": "popup/popup.html",
+        "default_icon": {
+            "16": "icons/icon16.png",
+            "48": "icons/icon48.png",
+            "128": "icons/icon128.png"
+        }
+    },
+    "background": {
+        "service_worker": "background/service-worker.js"
+    },
+    "side_panel": {
+        "default_path": "sidepanel/sidepanel.html"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "lib/Readability.js",
+                "modules/phonetic-mapper.js",
+                "modules/text-analyzer.js",
+                "modules/tts-engine.js",
+                "modules/stt-engine.js",
+                "modules/stt-continuous.js",
+                "modules/tts-router.js",
+                "modules/context-learning.js",
+                "agent/language-policy.js",
+                "agent/page-extractor.js",
+                "content/overlay.js",
+                "content/reader-mode.js",
+                "content/copilot-overlay.js",
+                "content/content.js"
+            ],
+            "css": [
+                "content/overlay.css",
+                "content/reader-mode.css",
+                "content/copilot-overlay.css"
+            ],
+            "run_at": "document_idle"
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "icons/*",
+                "data/*",
+                "codex_accounts.json"
+            ],
+            "matches": [
+                "<all_urls>"
+            ]
+        }
+    ],
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    },
+    "oauth2": {
+        "client_id": "982188617894-ndkm5g1fu6d2olp8ea5h1gr4rjil8sao.apps.googleusercontent.com",
+        "scopes": [
+            "https://www.googleapis.com/auth/generative-language.retriever",
+            "openid",
+            "https://www.googleapis.com/auth/userinfo.email",
+            "https://www.googleapis.com/auth/userinfo.profile"
+        ]
+    },
+    "declarative_net_request": {
+        "rule_resources": [
+            {
+                "id": "ruleset_1",
+                "enabled": true,
+                "path": "rules.json"
+            }
+        ]
+    }
+}

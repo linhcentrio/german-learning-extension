@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeutschMeister</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="popup-container">
+        <!-- Header -->
+        <header class="popup-header">
+            <div class="logo-section">
+                <div class="logo-icon">🇩🇪</div>
+                <div class="logo-text">
+                    <h1>DeutschMeister</h1>
+                    <span class="version">v1.0</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Status Cards -->
+        <div class="status-grid">
+            <div class="status-card" id="card-overlay">
+                <div class="status-icon">📝</div>
+                <div class="status-info">
+                    <span class="status-label">Phiên âm</span>
+                    <span class="status-value" id="status-overlay">Đang kiểm tra...</span>
+                </div>
+                <div class="status-dot" id="dot-overlay"></div>
+            </div>
+
+            <div class="status-card" id="card-api">
+                <div class="status-icon">🤖</div>
+                <div class="status-info">
+                    <span class="status-label">Gemini AI</span>
+                    <span class="status-value" id="status-api">Chưa kết nối</span>
+                </div>
+                <div class="status-dot" id="dot-api"></div>
+            </div>
+
+            <div class="status-card" id="card-page">
+                <div class="status-icon">🌐</div>
+                <div class="status-info">
+                    <span class="status-label">Trang hiện tại</span>
+                    <span class="status-value" id="status-page">Đang phân tích...</span>
+                </div>
+                <div class="status-dot" id="dot-page"></div>
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="actions">
+            <button class="btn btn-primary" id="btn-toggle-overlay">
+                <span class="btn-icon">✨</span>
+                <span class="btn-text">Bật/Tắt Phiên Âm</span>
+            </button>
+
+            <button class="btn btn-secondary" id="btn-toggle-reader">
+                <span class="btn-icon">📖</span>
+                <span class="btn-text">Bật/Tắt Reader Mode</span>
+            </button>
+
+            <button class="btn btn-secondary" id="btn-toggle-copilot">
+                <span class="btn-icon">💬</span>
+                <span class="btn-text">Bật/Tắt Copilot</span>
+            </button>
+
+            <button class="btn btn-secondary" id="btn-open-panel">
+                <span class="btn-icon">📋</span>
+                <span class="btn-text">Mở Panel Phân Tích</span>
+            </button>
+
+            <button class="btn btn-secondary" id="btn-open-dashboard">
+                <span class="btn-icon">🎓</span>
+                <span class="btn-text">Dashboard Học Tập</span>
+            </button>
+        </div>
+
+        <!-- News Sources Widget -->
+        <div class="popup-news-section" style="padding: 0 16px; margin-bottom: 12px;">
+            <div style="font-size:10px; font-weight:700; color:#94a3b8; text-transform:uppercase; letter-spacing:0.8px; margin-bottom:8px; display:flex; align-items:center; gap:6px;">
+                <span>📰</span> Đọc báo & Tin tức đề xuất
+            </div>
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:8px;">
+                <a href="https://www.nachrichtenleicht.de/" target="_blank" class="news-link" style="display:flex; align-items:center; gap:8px; padding:8px; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.06); border-radius:8px; text-decoration:none; color:#e2e8f0; font-size:12px; transition:all 0.2s;">
+                    <span style="font-size:14px;">🌱</span>
+                    <div>
+                        <div style="font-weight:600; color:#a5b4fc;">Nachrichtenleicht</div>
+                        <span style="font-size:8px; color:#10b981; font-weight:700; text-transform:uppercase;">Cơ bản A1-A2</span>
+                    </div>
+                </a>
+                <a href="https://learndeutsch.dw.com/" target="_blank" class="news-link" style="display:flex; align-items:center; gap:8px; padding:8px; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.06); border-radius:8px; text-decoration:none; color:#e2e8f0; font-size:12px; transition:all 0.2s;">
+                    <span style="font-size:14px;">🎓</span>
+                    <div>
+                        <div style="font-weight:600; color:#a5b4fc;">DW Learn German</div>
+                        <span style="font-size:8px; color:#10b981; font-weight:700; text-transform:uppercase;">Mọi cấp độ</span>
+                    </div>
+                </a>
+                <a href="https://www.dw.com/de/langsam-gesprochene-nachrichten-learning-german/a-2902081" target="_blank" class="news-link" style="display:flex; align-items:center; gap:8px; padding:8px; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.06); border-radius:8px; text-decoration:none; color:#e2e8f0; font-size:12px; transition:all 0.2s;">
+                    <span style="font-size:14px;">🔊</span>
+                    <div>
+                        <div style="font-weight:600; color:#a5b4fc;">DW Tin Đọc Chậm</div>
+                        <span style="font-size:8px; color:#3b82f6; font-weight:700; text-transform:uppercase;">Trung cấp B1-B2</span>
+                    </div>
+                </a>
+                <a href="https://www.deutsch-perfekt.com/" target="_blank" class="news-link" style="display:flex; align-items:center; gap:8px; padding:8px; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.06); border-radius:8px; text-decoration:none; color:#e2e8f0; font-size:12px; transition:all 0.2s;">
+                    <span style="font-size:14px;">📖</span>
+                    <div>
+                        <div style="font-weight:600; color:#a5b4fc;">Deutsch Perfekt</div>
+                        <span style="font-size:8px; color:#3b82f6; font-weight:700; text-transform:uppercase;">Nâng cao B1-C1</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Stats Bar -->
+        <div class="stats-bar">
+            <div class="stat">
+                <span class="stat-num" id="stat-words">0</span>
+                <span class="stat-label">Từ đã học</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <span class="stat-num" id="stat-streak">0</span>
+                <span class="stat-label">Ngày streak</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <span class="stat-num" id="stat-cards">0</span>
+                <span class="stat-label">Flashcards</span>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="popup-footer">
+            <a href="#" id="link-settings" class="footer-link">⚙️ Cài đặt</a>
+            <a href="#" id="link-help" class="footer-link">❓ Hướng dẫn</a>
+        </footer>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{ 
+  "name": "com.deutschmeister.tts_host", 
+  "description": "DeutschMeister Native Edge TTS Provider", 
+  "path": "G:\\Other computers\\LinhAI.dev\\AI.dev\\chrome_extension\\german-learning-extension\\native_host\\tts_host_wrapper.bat", 
+  "type": "stdio", 
+  "allowed_origins": [ 
+    "chrome-extension://acmoigbijfbiddlahfcbckehfhpbalae/" 
+  ] 
+} 

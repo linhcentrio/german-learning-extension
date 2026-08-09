@@ -1,0 +1,406 @@
+/* ============================================================================
+ * DeutschMeister — Furigana-Style Phonetic Overlay
+ * ============================================================================
+ * Japanese-style phonetic annotations ABOVE German words using <ruby> / <rt>.
+ * Rich hover popup with meaning, grammar, TTS, examples, flashcard.
+ */
+
+/* ============= RUBY ANNOTATIONS (Furigana) ============= */
+
+.dm-ruby-wrapper {
+    display: inline !important;
+    white-space: normal !important;
+}
+
+.dm-ruby {
+    display: inline-flex !important;
+    flex-direction: column-reverse !important;
+    align-items: center !important;
+    vertical-align: bottom !important;
+    position: relative !important;
+    cursor: pointer !important;
+    transition: background 0.15s ease;
+    border-radius: 2px;
+    margin-top: 0.1em !important;
+}
+
+.dm-ruby:hover {
+    background: rgba(102, 126, 234, 0.10);
+}
+
+.dm-ruby rt {
+    display: block !important;
+    font-size: 0.58em !important;
+    font-weight: 500 !important;
+    color: #667eea !important;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif !important;
+    letter-spacing: 0.2px !important;
+    font-style: normal !important;
+    user-select: none !important;
+    opacity: 0.85 !important;
+    line-height: 1.1 !important;
+    margin-bottom: 2px !important;
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+    .dm-ruby rt {
+        display: block !important;
+        color: #a5b4fc !important;
+        opacity: 0.9 !important;
+    }
+    .dm-ruby:hover {
+        background: rgba(165, 180, 252, 0.12);
+    }
+}
+
+/* Selected word */
+.dm-ruby.dm-selected {
+    background: rgba(251, 191, 36, 0.18) !important;
+    outline: 1.5px solid rgba(245, 158, 11, 0.4);
+    outline-offset: 1px;
+}
+
+/* TTS highlight */
+.dm-ruby.dm-speaking {
+    background: rgba(16, 185, 129, 0.12) !important;
+    outline: 1.5px solid rgba(16, 185, 129, 0.4);
+    outline-offset: 1px;
+}
+
+/* Sentence highlight */
+.dm-sentence-hover {
+    background: rgba(102, 126, 234, 0.06);
+    border-radius: 3px;
+    transition: background 0.15s;
+}
+
+/* ============= RICH HOVER POPUP ============= */
+
+.dm-popup {
+    position: fixed;
+    z-index: 2147483647;
+    min-width: 280px;
+    max-width: 380px;
+    background: #1a1a2e;
+    border: 1px solid rgba(102, 126, 234, 0.25);
+    border-radius: 14px;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255,255,255,0.04);
+    font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif;
+    color: #e2e8f0;
+    font-size: 13px;
+    line-height: 1.5;
+    pointer-events: auto;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    overflow: hidden;
+}
+
+.dm-popup.dm-popup-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Arrow pointing to word */
+.dm-popup::before {
+    content: '';
+    position: absolute;
+    bottom: -7px;
+    left: 30px;
+    width: 12px;
+    height: 12px;
+    background: #1a1a2e;
+    border-right: 1px solid rgba(102, 126, 234, 0.25);
+    border-bottom: 1px solid rgba(102, 126, 234, 0.25);
+    transform: rotate(45deg);
+}
+
+.dm-popup.dm-popup-below::before {
+    top: -7px;
+    bottom: auto;
+    border-right: none;
+    border-bottom: none;
+    border-left: 1px solid rgba(102, 126, 234, 0.25);
+    border-top: 1px solid rgba(102, 126, 234, 0.25);
+}
+
+/* Popup header */
+.dm-popup-header {
+    padding: 12px 14px 8px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.dm-popup-word {
+    font-size: 18px;
+    font-weight: 700;
+    color: #f1f5f9;
+}
+
+.dm-popup-article {
+    color: #a5b4fc;
+    font-weight: 600;
+    margin-right: 4px;
+}
+
+.dm-popup-phonetic {
+    font-size: 12px;
+    color: #818cf8;
+    font-weight: 500;
+    margin-top: 2px;
+}
+
+.dm-popup-actions {
+    display: flex;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.dm-popup-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.08);
+    background: rgba(255,255,255,0.04);
+    color: #94a3b8;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    transition: all 0.15s;
+}
+
+.dm-popup-btn:hover {
+    background: rgba(102, 126, 234, 0.15);
+    color: #a5b4fc;
+    border-color: rgba(102, 126, 234, 0.3);
+}
+
+.dm-popup-btn.dm-popup-btn-active {
+    background: rgba(102, 126, 234, 0.2);
+    color: #c7d2fe;
+    border-color: rgba(102, 126, 234, 0.38);
+}
+
+/* Popup body */
+.dm-popup-body {
+    padding: 0 14px 10px;
+}
+
+.dm-popup-divider {
+    height: 1px;
+    background: rgba(255,255,255,0.06);
+    margin: 6px 0;
+}
+
+/* Meaning */
+.dm-popup-meaning {
+    font-size: 14px;
+    font-weight: 600;
+    color: #10b981;
+    margin-bottom: 4px;
+}
+
+/* Grammar / word type */
+.dm-popup-grammar {
+    font-size: 11px;
+    color: #64748b;
+    font-style: italic;
+    margin-bottom: 6px;
+}
+
+/* Example sentences */
+.dm-popup-examples {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.dm-popup-example {
+    font-size: 12px;
+    color: #94a3b8;
+    padding: 3px 0;
+    border-left: 2px solid rgba(102, 126, 234, 0.2);
+    padding-left: 8px;
+    margin-bottom: 4px;
+    line-height: 1.5;
+}
+
+.dm-popup-example-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.dm-popup-example-tts {
+    width: 24px;
+    height: 24px;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.dm-popup-example-text {
+    color: #cbd5e1;
+}
+
+.dm-popup-example em {
+    display: block;
+    margin-left: 32px;
+    color: #a5b4fc;
+    font-style: normal;
+    font-weight: 600;
+}
+
+/* Loading state */
+.dm-popup-loading {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.dm-popup-spinner {
+    width: 14px;
+    height: 14px;
+    border: 2px solid rgba(102, 126, 234, 0.2);
+    border-top-color: #667eea;
+    border-radius: 50%;
+    animation: dm-spin 0.7s linear infinite;
+}
+
+/* Footer / flashcard bar */
+.dm-popup-footer {
+    padding: 8px 14px;
+    background: rgba(255,255,255,0.02);
+    border-top: 1px solid rgba(255,255,255,0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dm-popup-add-fc {
+    font-size: 11px;
+    color: #818cf8;
+    background: rgba(102, 126, 234, 0.08);
+    border: 1px solid rgba(102, 126, 234, 0.15);
+    padding: 4px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 500;
+    transition: background 0.15s;
+}
+
+.dm-popup-add-fc:hover {
+    background: rgba(102, 126, 234, 0.2);
+}
+
+/* ============= SENTENCE POPUP ============= */
+
+.dm-sentence-popup {
+    position: fixed;
+    z-index: 2147483646;
+    max-width: 500px;
+    background: #1e293b;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 13px;
+    color: #cbd5e1;
+    box-shadow: 0 6px 30px rgba(0,0,0,0.35);
+    line-height: 1.6;
+    opacity: 0;
+    transform: translateY(4px);
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.dm-sentence-popup.dm-popup-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.dm-sentence-popup .dm-sentence-original {
+    color: #a5b4fc;
+    font-weight: 500;
+    margin-bottom: 4px;
+    white-space: pre-wrap;
+}
+
+.dm-sentence-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.dm-sentence-tts-btn {
+    flex-shrink: 0;
+}
+
+.dm-sentence-popup .dm-sentence-translation {
+    color: #10b981;
+    font-weight: 600;
+}
+
+.dm-sentence-token {
+    transition: background 0.15s ease, color 0.15s ease;
+    border-radius: 4px;
+}
+
+.dm-sentence-token-speaking {
+    background: rgba(102, 126, 234, 0.22);
+    color: #ffffff;
+}
+
+/* ============= FAB ============= */
+
+.dm-fab {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(102, 126, 234, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    z-index: 999998;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dm-fab:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 30px rgba(102, 126, 234, 0.5);
+}
+
+/* ============= LOADING ============= */
+
+@keyframes dm-spin {
+    to { transform: rotate(360deg); }
+}
+
+/* ============= SENTENCE MARK ============= */
+
+.dm-sentence {
+    display: inline;
+    cursor: default;
+    transition: background 0.2s;
+    border-radius: 2px;
+}
+
+.dm-sentence:hover {
+    background: rgba(102, 126, 234, 0.05);
+}

@@ -1,0 +1,5304 @@
+{
+  "ab": {
+    "m": "Chắc rồi!",
+    "t": ""
+  },
+  "abend": {
+    "m": "- Chào buổi tối.",
+    "t": ""
+  },
+  "Abend": {
+    "m": "- Chào buổi tối.",
+    "t": "Nomen"
+  },
+  "abendessen": {
+    "m": "Bữa ăn tối",
+    "t": ""
+  },
+  "Abendessen": {
+    "m": "Bữa ăn tối",
+    "t": "Nomen"
+  },
+  "aber": {
+    "m": "nhưng",
+    "t": "Konjunktion"
+  },
+  "abholen": {
+    "m": "nhận hàng",
+    "t": ""
+  },
+  "abschluss": {
+    "m": "Kết thúc.",
+    "t": ""
+  },
+  "Abschluss": {
+    "m": "Kết thúc.",
+    "t": "Nomen"
+  },
+  "abteilung": {
+    "m": "Phòng ban",
+    "t": ""
+  },
+  "Abteilung": {
+    "m": "Phòng ban",
+    "t": "Nomen"
+  },
+  "acht": {
+    "m": "tám",
+    "t": ""
+  },
+  "achtzehn": {
+    "m": "18.",
+    "t": ""
+  },
+  "achtzig": {
+    "m": "eighty",
+    "t": ""
+  },
+  "ähnlichkeit": {
+    "m": "Điểm tương đồng",
+    "t": ""
+  },
+  "Ähnlichkeit": {
+    "m": "Điểm tương đồng",
+    "t": "Nomen"
+  },
+  "ahnung": {
+    "m": "Gợi ý",
+    "t": ""
+  },
+  "Ahnung": {
+    "m": "Gợi ý",
+    "t": "Nomen"
+  },
+  "aktuell": {
+    "m": "Hiện_thời",
+    "t": ""
+  },
+  "alle": {
+    "m": "tất cả",
+    "t": "Adj."
+  },
+  "allein": {
+    "m": "Mình tôi.",
+    "t": ""
+  },
+  "allgemein": {
+    "m": "Chung chung",
+    "t": ""
+  },
+  "als": {
+    "m": "như là, khi (quá khứ)",
+    "t": "Konjunktion"
+  },
+  "also": {
+    "m": "Vậy...",
+    "t": ""
+  },
+  "alt": {
+    "m": "cũ, già",
+    "t": "Adj."
+  },
+  "an": {
+    "m": "tại, bên cạnh",
+    "t": "Präposition"
+  },
+  "anbieten": {
+    "m": "mời, đề nghị",
+    "t": "Verb"
+  },
+  "ändern": {
+    "m": "thay đổi",
+    "t": ""
+  },
+  "anfangen": {
+    "m": "bắt đầu",
+    "t": "Verb"
+  },
+  "angebot": {
+    "m": "Phục vụ",
+    "t": ""
+  },
+  "Angebot": {
+    "m": "Phục vụ",
+    "t": "Nomen"
+  },
+  "angemessen": {
+    "m": "hợp lý",
+    "t": ""
+  },
+  "angst": {
+    "m": "Lo âu",
+    "t": ""
+  },
+  "Angst": {
+    "m": "Lo âu",
+    "t": "Nomen"
+  },
+  "ansehen": {
+    "m": "nhìn",
+    "t": "Verb"
+  },
+  "anteil": {
+    "m": "Tập hợp con",
+    "t": ""
+  },
+  "Anteil": {
+    "m": "Tập hợp con",
+    "t": "Nomen"
+  },
+  "antrag": {
+    "m": "Ứng dụng",
+    "t": ""
+  },
+  "Antrag": {
+    "m": "Ứng dụng",
+    "t": "Nomen"
+  },
+  "antwort": {
+    "m": "Trả lời",
+    "t": ""
+  },
+  "Antwort": {
+    "m": "Trả lời",
+    "t": "Nomen"
+  },
+  "antworten": {
+    "m": "trả lời",
+    "t": "Verb"
+  },
+  "Apfel": {
+    "m": "quả táo",
+    "t": "Nomen",
+    "a": "der"
+  },
+  "apotheke": {
+    "m": "Nhà thuốc",
+    "t": ""
+  },
+  "Apotheke": {
+    "m": "Nhà thuốc",
+    "t": "Nomen"
+  },
+  "april": {
+    "m": "Tháng tư",
+    "t": ""
+  },
+  "April": {
+    "m": "Tháng tư",
+    "t": "Nomen"
+  },
+  "Arbeit": {
+    "m": "công việc",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "arbeiten": {
+    "m": "làm việc",
+    "t": "Verb"
+  },
+  "ärgern": {
+    "m": "làm phiền",
+    "t": ""
+  },
+  "arm": {
+    "m": "Cánh tay",
+    "t": ""
+  },
+  "Arm": {
+    "m": "Cánh tay",
+    "t": "Nomen"
+  },
+  "artikel": {
+    "m": "Mục",
+    "t": ""
+  },
+  "Artikel": {
+    "m": "Mục",
+    "t": "Nomen"
+  },
+  "arzt": {
+    "m": "Bác sỹ",
+    "t": ""
+  },
+  "Arzt": {
+    "m": "Bác sỹ",
+    "t": "Nomen"
+  },
+  "auf": {
+    "m": "trên",
+    "t": "Präposition"
+  },
+  "Auf Wiedersehen": {
+    "m": "Hẹn gặp lại",
+    "t": "Interj."
+  },
+  "aufgabe": {
+    "m": "TÃ¡c vá»¥",
+    "t": ""
+  },
+  "Aufgabe": {
+    "m": "TÃ¡c vá»¥",
+    "t": "Nomen"
+  },
+  "aufhören": {
+    "m": "- Dẹp ngay.",
+    "t": ""
+  },
+  "aufstehen": {
+    "m": "- Đứng dậy.",
+    "t": ""
+  },
+  "aufwachen": {
+    "m": "- Dậy mau!",
+    "t": ""
+  },
+  "Auge": {
+    "m": "mắt",
+    "t": "Nomen",
+    "a": "das"
+  },
+  "august": {
+    "m": "Tháng tám",
+    "t": ""
+  },
+  "August": {
+    "m": "Tháng tám",
+    "t": "Nomen"
+  },
+  "aus": {
+    "m": "từ (nguồn gốc)",
+    "t": "Präposition"
+  },
+  "ausbildung": {
+    "m": "- Học vấn, zero.",
+    "t": ""
+  },
+  "Ausbildung": {
+    "m": "- Học vấn, zero.",
+    "t": "Nomen"
+  },
+  "ausgeben": {
+    "m": "chi tiêu",
+    "t": ""
+  },
+  "ausreichend": {
+    "m": "đủ",
+    "t": ""
+  },
+  "ausruhen": {
+    "m": "Tiểu thư đi nghỉ đi.",
+    "t": ""
+  },
+  "aussehen": {
+    "m": "có vẻ ngoài",
+    "t": "Verb"
+  },
+  "außer": {
+    "m": "Ngoại trừ nó...",
+    "t": ""
+  },
+  "außerdem": {
+    "m": "Bên cạnh đó ...",
+    "t": ""
+  },
+  "ausweis": {
+    "m": "Bảng tên",
+    "t": ""
+  },
+  "Ausweis": {
+    "m": "Bảng tên",
+    "t": "Nomen"
+  },
+  "auswirkung": {
+    "m": "Tác động",
+    "t": ""
+  },
+  "Auswirkung": {
+    "m": "Tác động",
+    "t": "Nomen"
+  },
+  "Auto": {
+    "m": "xe hơi",
+    "t": "Nomen",
+    "a": "das"
+  },
+  "backen": {
+    "m": "Nướng",
+    "t": ""
+  },
+  "bad": {
+    "m": "Bố ơi.",
+    "t": ""
+  },
+  "Bad": {
+    "m": "Bố ơi.",
+    "t": "Nomen"
+  },
+  "bahnhof": {
+    "m": "Nhà ga",
+    "t": ""
+  },
+  "Bahnhof": {
+    "m": "Nhà ga",
+    "t": "Nomen"
+  },
+  "bald": {
+    "m": "Thì sớm...",
+    "t": ""
+  },
+  "balkon": {
+    "m": "Ban công",
+    "t": ""
+  },
+  "Balkon": {
+    "m": "Ban công",
+    "t": "Nomen"
+  },
+  "banane": {
+    "m": "CHUỐI",
+    "t": ""
+  },
+  "Banane": {
+    "m": "CHUỐI",
+    "t": "Nomen"
+  },
+  "bank": {
+    "m": "ngân hàng",
+    "t": ""
+  },
+  "Bank": {
+    "m": "ngân hàng",
+    "t": "Nomen"
+  },
+  "bauch": {
+    "m": "Bụng",
+    "t": ""
+  },
+  "Bauch": {
+    "m": "Bụng",
+    "t": "Nomen"
+  },
+  "bauen": {
+    "m": "xây dựng",
+    "t": ""
+  },
+  "baum": {
+    "m": "cây",
+    "t": ""
+  },
+  "Baum": {
+    "m": "cây",
+    "t": "Nomen"
+  },
+  "bedeuten": {
+    "m": "có nghĩa là",
+    "t": "Verb"
+  },
+  "bedeutend": {
+    "m": "đáng kể",
+    "t": ""
+  },
+  "bedingung": {
+    "m": "Äiá»u kiá»n",
+    "t": ""
+  },
+  "Bedingung": {
+    "m": "Äiá»u kiá»n",
+    "t": "Nomen"
+  },
+  "begeistern": {
+    "m": "nhiệt tình",
+    "t": ""
+  },
+  "beginnen": {
+    "m": "bắt đầu",
+    "t": "Verb"
+  },
+  "begrüßen": {
+    "m": "chào mừng",
+    "t": ""
+  },
+  "behörde": {
+    "m": "Quyền hạn",
+    "t": ""
+  },
+  "Behörde": {
+    "m": "Quyền hạn",
+    "t": "Nomen"
+  },
+  "bei": {
+    "m": "tại, ở",
+    "t": "Präposition"
+  },
+  "bein": {
+    "m": "- Tôi lấy chân.",
+    "t": ""
+  },
+  "Bein": {
+    "m": "- Tôi lấy chân.",
+    "t": "Nomen"
+  },
+  "beispiel": {
+    "m": "Mẫu",
+    "t": ""
+  },
+  "Beispiel": {
+    "m": "Mẫu",
+    "t": "Nomen"
+  },
+  "beitrag": {
+    "m": "Đóng góp",
+    "t": ""
+  },
+  "Beitrag": {
+    "m": "Đóng góp",
+    "t": "Nomen"
+  },
+  "bekannt": {
+    "m": "- Có tiếng?",
+    "t": ""
+  },
+  "bekommen": {
+    "m": "nhận được",
+    "t": "Verb"
+  },
+  "bemerken": {
+    "m": "thông báo",
+    "t": ""
+  },
+  "benutzen": {
+    "m": "áp dụng",
+    "t": ""
+  },
+  "beobachten": {
+    "m": "\"Quan sát.\"",
+    "t": ""
+  },
+  "bereich": {
+    "m": "Khu vực",
+    "t": ""
+  },
+  "Bereich": {
+    "m": "Khu vực",
+    "t": "Nomen"
+  },
+  "bereit": {
+    "m": "- Rồi.",
+    "t": ""
+  },
+  "berg": {
+    "m": "Núi",
+    "t": ""
+  },
+  "Berg": {
+    "m": "Núi",
+    "t": "Nomen"
+  },
+  "bericht": {
+    "m": "Báo cáo",
+    "t": ""
+  },
+  "Bericht": {
+    "m": "Báo cáo",
+    "t": "Nomen"
+  },
+  "berichten": {
+    "m": "tin nhắn",
+    "t": ""
+  },
+  "berücksichtigen": {
+    "m": "xem xét",
+    "t": ""
+  },
+  "beruf": {
+    "m": "Nghề",
+    "t": ""
+  },
+  "Beruf": {
+    "m": "Nghề",
+    "t": "Nomen"
+  },
+  "berühmt": {
+    "m": "nổi tiếng",
+    "t": ""
+  },
+  "beschäftigt": {
+    "m": "Bận rồi.",
+    "t": ""
+  },
+  "bescheid": {
+    "m": "Thông báo",
+    "t": ""
+  },
+  "Bescheid": {
+    "m": "Thông báo",
+    "t": "Nomen"
+  },
+  "beschreiben": {
+    "m": "mô tả",
+    "t": ""
+  },
+  "besetzt": {
+    "m": "Em đang ở trong này!",
+    "t": ""
+  },
+  "besitzen": {
+    "m": "riêng",
+    "t": ""
+  },
+  "besonder": {
+    "m": "đặc biệt",
+    "t": ""
+  },
+  "besonders": {
+    "m": "Mà là đặc biệt.",
+    "t": ""
+  },
+  "besprechung": {
+    "m": "- Tớ đang họp.",
+    "t": ""
+  },
+  "Besprechung": {
+    "m": "- Tớ đang họp.",
+    "t": "Nomen"
+  },
+  "bestehen": {
+    "m": "tồn tại, thi đỗ",
+    "t": "Verb"
+  },
+  "bestellen": {
+    "m": "đơn hàng",
+    "t": ""
+  },
+  "bestimmt": {
+    "m": "Chắc chắn rồi Thumper.",
+    "t": ""
+  },
+  "besuchen": {
+    "m": "- Thăm nhà?",
+    "t": ""
+  },
+  "beteiligen": {
+    "m": "tham gia",
+    "t": ""
+  },
+  "betrag": {
+    "m": "Mức độ:",
+    "t": ""
+  },
+  "Betrag": {
+    "m": "Mức độ:",
+    "t": "Nomen"
+  },
+  "betreffen": {
+    "m": "liên quan đến",
+    "t": "Verb"
+  },
+  "Bett": {
+    "m": "cái giường",
+    "t": "Nomen",
+    "a": "das"
+  },
+  "beurteilen": {
+    "m": "đánh giá",
+    "t": ""
+  },
+  "bevor": {
+    "m": "Xin...",
+    "t": ""
+  },
+  "bevorzugen": {
+    "m": "thích",
+    "t": ""
+  },
+  "bewegen": {
+    "m": "di chuyển",
+    "t": ""
+  },
+  "bewerten": {
+    "m": "đánh giá",
+    "t": ""
+  },
+  "bezahlen": {
+    "m": "trả lương",
+    "t": ""
+  },
+  "beziehung": {
+    "m": "mối quan hệ",
+    "t": ""
+  },
+  "Beziehung": {
+    "m": "mối quan hệ",
+    "t": "Nomen"
+  },
+  "bibliothek": {
+    "m": "Thư viện",
+    "t": ""
+  },
+  "Bibliothek": {
+    "m": "Thư viện",
+    "t": "Nomen"
+  },
+  "bier": {
+    "m": "bia",
+    "t": ""
+  },
+  "Bier": {
+    "m": "bia",
+    "t": "Nomen"
+  },
+  "bieten": {
+    "m": "cung cấp",
+    "t": "Verb"
+  },
+  "bild": {
+    "m": "Hình ảnh",
+    "t": ""
+  },
+  "Bild": {
+    "m": "Hình ảnh",
+    "t": "Nomen"
+  },
+  "bilden": {
+    "m": "tạo thành, giáo dục",
+    "t": "Verb"
+  },
+  "bildung": {
+    "m": "phương pháp giáo dục",
+    "t": ""
+  },
+  "Bildung": {
+    "m": "phương pháp giáo dục",
+    "t": "Nomen"
+  },
+  "billig": {
+    "m": "rẻ",
+    "t": "Adj."
+  },
+  "bin": {
+    "m": "là, thì (tôi)",
+    "t": "Verb"
+  },
+  "bis": {
+    "m": "tới",
+    "t": ""
+  },
+  "bitte": {
+    "m": "Làm ơn.",
+    "t": ""
+  },
+  "Bitte": {
+    "m": "Làm ơn / Không có gì",
+    "t": "Interj."
+  },
+  "blau": {
+    "m": "Xanh lam",
+    "t": ""
+  },
+  "Blau": {
+    "m": "Xanh lam",
+    "t": "Nomen"
+  },
+  "bleiben": {
+    "m": "ở lại",
+    "t": "Verb"
+  },
+  "blume": {
+    "m": "Hoa",
+    "t": ""
+  },
+  "Blume": {
+    "m": "Hoa",
+    "t": "Nomen"
+  },
+  "blut": {
+    "m": "máu",
+    "t": ""
+  },
+  "Blut": {
+    "m": "máu",
+    "t": "Nomen"
+  },
+  "boden": {
+    "m": "Sàn",
+    "t": ""
+  },
+  "Boden": {
+    "m": "Sàn",
+    "t": "Nomen"
+  },
+  "böse": {
+    "m": "tà ác",
+    "t": ""
+  },
+  "branche": {
+    "m": "Ngành",
+    "t": ""
+  },
+  "Branche": {
+    "m": "Ngành",
+    "t": "Nomen"
+  },
+  "brauchen": {
+    "m": "cần",
+    "t": "Verb"
+  },
+  "braun": {
+    "m": "màu nâu",
+    "t": ""
+  },
+  "Braun": {
+    "m": "màu nâu",
+    "t": "Nomen"
+  },
+  "brechen": {
+    "m": "nghỉ giải lao",
+    "t": ""
+  },
+  "brief": {
+    "m": "Thư",
+    "t": ""
+  },
+  "Brief": {
+    "m": "Thư",
+    "t": "Nomen"
+  },
+  "brille": {
+    "m": "Kính mắt",
+    "t": ""
+  },
+  "Brille": {
+    "m": "Kính mắt",
+    "t": "Nomen"
+  },
+  "bringen": {
+    "m": "mang",
+    "t": "Verb"
+  },
+  "Brot": {
+    "m": "bánh mì",
+    "t": "Nomen",
+    "a": "das"
+  },
+  "brötchen": {
+    "m": "Bánh bao",
+    "t": ""
+  },
+  "Brötchen": {
+    "m": "Bánh bao",
+    "t": "Nomen"
+  },
+  "brücke": {
+    "m": "Ôi cái cầu !",
+    "t": ""
+  },
+  "Brücke": {
+    "m": "Ôi cái cầu !",
+    "t": "Nomen"
+  },
+  "Bruder": {
+    "m": "anh/em trai",
+    "t": "Nomen",
+    "a": "der"
+  },
+  "Buch": {
+    "m": "cuốn sách",
+    "t": "Nomen",
+    "a": "das"
+  },
+  "büro": {
+    "m": "PHÒNG TRỰC",
+    "t": ""
+  },
+  "Büro": {
+    "m": "PHÒNG TRỰC",
+    "t": "Nomen"
+  },
+  "bus": {
+    "m": "Xe buýt",
+    "t": ""
+  },
+  "Bus": {
+    "m": "Xe buýt",
+    "t": "Nomen"
+  },
+  "café": {
+    "m": "Quán cà phê",
+    "t": ""
+  },
+  "Café": {
+    "m": "Quán cà phê",
+    "t": "Nomen"
+  },
+  "chance": {
+    "m": "Chance.",
+    "t": ""
+  },
+  "Chance": {
+    "m": "Chance.",
+    "t": "Nomen"
+  },
+  "chef": {
+    "m": "Sếp!",
+    "t": ""
+  },
+  "Chef": {
+    "m": "Sếp!",
+    "t": "Nomen"
+  },
+  "computer": {
+    "m": "Máy tính",
+    "t": ""
+  },
+  "Computer": {
+    "m": "Máy tính",
+    "t": "Nomen"
+  },
+  "đã": {
+    "m": "thì quá khứ",
+    "t": "Partikel"
+  },
+  "dach": {
+    "m": "Mái nhà",
+    "t": ""
+  },
+  "Dach": {
+    "m": "Mái nhà",
+    "t": "Nomen"
+  },
+  "daher": {
+    "m": "do đó",
+    "t": ""
+  },
+  "damit": {
+    "m": "-Qua cái này này.",
+    "t": ""
+  },
+  "danach": {
+    "m": "Sau đó,",
+    "t": ""
+  },
+  "danke": {
+    "m": "- Cám ơn anh.",
+    "t": ""
+  },
+  "Danke": {
+    "m": "Cảm ơn",
+    "t": "Interj."
+  },
+  "dann": {
+    "m": "Vậy thì ...",
+    "t": ""
+  },
+  "darstellen": {
+    "m": "thể hiện",
+    "t": "Verb"
+  },
+  "darum": {
+    "m": "Là vì thế.",
+    "t": ""
+  },
+  "das": {
+    "m": "đây, này (giống trung)",
+    "t": "Artikel",
+    "a": "das"
+  },
+  "dass": {
+    "m": "rằng",
+    "t": "Konjunktion"
+  },
+  "dein": {
+    "m": "của bạn",
+    "t": "Poss."
+  },
+  "demokratie": {
+    "m": "cộng hòa",
+    "t": ""
+  },
+  "Demokratie": {
+    "m": "cộng hòa",
+    "t": "Nomen"
+  },
+  "denken": {
+    "m": "suy nghĩ",
+    "t": "Verb"
+  },
+  "denn": {
+    "m": "- Bời vì...",
+    "t": ""
+  },
+  "der": {
+    "m": "đây, này (giống đực)",
+    "t": "Artikel",
+    "a": "der"
+  },
+  "deshalb": {
+    "m": "Bạn sẽ có rất ít cơ hội.",
+    "t": ""
+  },
+  "deutsch": {
+    "m": "giấy&#10;",
+    "t": ""
+  },
+  "dezember": {
+    "m": "Tháng mười hai",
+    "t": ""
+  },
+  "Dezember": {
+    "m": "Tháng mười hai",
+    "t": "Nomen"
+  },
+  "dich": {
+    "m": "bạn (Akk.)",
+    "t": "Pronomen"
+  },
+  "die": {
+    "m": "đây, này (giống cái)",
+    "t": "Artikel",
+    "a": "die"
+  },
+  "dienstag": {
+    "m": "Thứ Ba",
+    "t": ""
+  },
+  "Dienstag": {
+    "m": "Thứ Ba",
+    "t": "Nomen"
+  },
+  "dieser": {
+    "m": "Hay cái này?",
+    "t": ""
+  },
+  "dir": {
+    "m": "bạn (Dat.)",
+    "t": "Pronomen"
+  },
+  "diskussion": {
+    "m": "sự thảo luận",
+    "t": ""
+  },
+  "Diskussion": {
+    "m": "sự thảo luận",
+    "t": "Nomen"
+  },
+  "doch": {
+    "m": "- Bố muốn giữ im lặng...",
+    "t": ""
+  },
+  "dokument": {
+    "m": "& Tài liệu",
+    "t": ""
+  },
+  "Dokument": {
+    "m": "& Tài liệu",
+    "t": "Nomen"
+  },
+  "donnerstag": {
+    "m": "Thá»© NÄm",
+    "t": ""
+  },
+  "Donnerstag": {
+    "m": "Thá»© NÄm",
+    "t": "Nomen"
+  },
+  "dorf": {
+    "m": "làng",
+    "t": ""
+  },
+  "Dorf": {
+    "m": "làng",
+    "t": "Nomen"
+  },
+  "dort": {
+    "m": "đằng kia",
+    "t": ""
+  },
+  "drehen": {
+    "m": "xoay",
+    "t": ""
+  },
+  "drei": {
+    "m": "ba",
+    "t": ""
+  },
+  "dreißig": {
+    "m": "30.",
+    "t": ""
+  },
+  "dreizehn": {
+    "m": "Mười ba.",
+    "t": ""
+  },
+  "dringend": {
+    "m": "Khẩn cấp",
+    "t": ""
+  },
+  "drittel": {
+    "m": "Một phần ba",
+    "t": ""
+  },
+  "Drittel": {
+    "m": "Một phần ba",
+    "t": "Nomen"
+  },
+  "drücken": {
+    "m": "Siết chặt.",
+    "t": ""
+  },
+  "du": {
+    "m": "bạn",
+    "t": "Pronomen"
+  },
+  "dunkel": {
+    "m": "Tối",
+    "t": ""
+  },
+  "durch": {
+    "m": "qua, xuyên qua",
+    "t": "Präposition"
+  },
+  "durchführen": {
+    "m": "thực hiện",
+    "t": ""
+  },
+  "durchsetzen": {
+    "m": "thực thi",
+    "t": ""
+  },
+  "dürfen": {
+    "m": "được phép",
+    "t": "Verb"
+  },
+  "durstig": {
+    "m": "Anh khát không?",
+    "t": ""
+  },
+  "e-mail": {
+    "m": "Email",
+    "t": ""
+  },
+  "E-Mail": {
+    "m": "Email",
+    "t": "Nomen"
+  },
+  "echt": {
+    "m": "Thật sao!",
+    "t": ""
+  },
+  "effektiv": {
+    "m": "Hữu hiệu",
+    "t": ""
+  },
+  "eigen": {
+    "m": "riêng",
+    "t": ""
+  },
+  "eigenschaft": {
+    "m": "Thuộc tính",
+    "t": ""
+  },
+  "Eigenschaft": {
+    "m": "Thuộc tính",
+    "t": "Nomen"
+  },
+  "eigentlich": {
+    "m": "Chỉ là...",
+    "t": ""
+  },
+  "ein": {
+    "m": "một (m./n.)",
+    "t": "Artikel"
+  },
+  "eine": {
+    "m": "một (f.)",
+    "t": "Artikel"
+  },
+  "einfach": {
+    "m": "Trung Trực",
+    "t": ""
+  },
+  "einfluss": {
+    "m": "Có ảnh hưởng sao?",
+    "t": ""
+  },
+  "Einfluss": {
+    "m": "Có ảnh hưởng sao?",
+    "t": "Nomen"
+  },
+  "einführen": {
+    "m": "giới thiệu",
+    "t": ""
+  },
+  "einige": {
+    "m": "một số",
+    "t": ""
+  },
+  "einladen": {
+    "m": "Mời",
+    "t": ""
+  },
+  "einrichten": {
+    "m": "Cáº¥u & hÃ¬nh",
+    "t": ""
+  },
+  "eins": {
+    "m": "một",
+    "t": ""
+  },
+  "einsetzen": {
+    "m": "chèn",
+    "t": ""
+  },
+  "elegant": {
+    "m": "Tao nhã",
+    "t": ""
+  },
+  "elf": {
+    "m": "11",
+    "t": ""
+  },
+  "Eltern": {
+    "m": "bố mẹ",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "empfangen": {
+    "m": "đã nhận",
+    "t": ""
+  },
+  "empfehlen": {
+    "m": "đề xuất",
+    "t": ""
+  },
+  "endlich": {
+    "m": "- Cuối cùng cũng đến!",
+    "t": ""
+  },
+  "energie": {
+    "m": "năng lượng",
+    "t": ""
+  },
+  "Energie": {
+    "m": "năng lượng",
+    "t": "Nomen"
+  },
+  "englisch": {
+    "m": "tiếng Anh",
+    "t": ""
+  },
+  "entscheiden": {
+    "m": "Chọn?",
+    "t": ""
+  },
+  "entschuldigung": {
+    "m": "- Anh xin lỗi.",
+    "t": ""
+  },
+  "Entschuldigung": {
+    "m": "- Anh xin lỗi.",
+    "t": "Nomen"
+  },
+  "entsprechen": {
+    "m": "tương ứng",
+    "t": "Verb"
+  },
+  "entstehen": {
+    "m": "hình thành",
+    "t": "Verb"
+  },
+  "entwickeln": {
+    "m": "phát triển",
+    "t": "Verb"
+  },
+  "entwicklung": {
+    "m": "Phát triển",
+    "t": ""
+  },
+  "Entwicklung": {
+    "m": "Phát triển",
+    "t": "Nomen"
+  },
+  "er": {
+    "m": "anh ấy",
+    "t": "Pronomen"
+  },
+  "erfahrung": {
+    "m": "Trải nghiệm",
+    "t": ""
+  },
+  "Erfahrung": {
+    "m": "Trải nghiệm",
+    "t": "Nomen"
+  },
+  "erfolg": {
+    "m": "Nguồn",
+    "t": ""
+  },
+  "Erfolg": {
+    "m": "Nguồn",
+    "t": "Nomen"
+  },
+  "ergeben": {
+    "m": "mang lại kết quả",
+    "t": "Verb"
+  },
+  "ergebnis": {
+    "m": "Kết quả",
+    "t": ""
+  },
+  "Ergebnis": {
+    "m": "Kết quả",
+    "t": "Nomen"
+  },
+  "erhalten": {
+    "m": "nhận được",
+    "t": "Verb"
+  },
+  "erheblich": {
+    "m": "đáng kể",
+    "t": ""
+  },
+  "erinnern": {
+    "m": "nhớ lại",
+    "t": "Verb"
+  },
+  "erkältung": {
+    "m": "Lạnh",
+    "t": ""
+  },
+  "Erkältung": {
+    "m": "Lạnh",
+    "t": "Nomen"
+  },
+  "erkennen": {
+    "m": "nhận ra",
+    "t": "Verb"
+  },
+  "erklären": {
+    "m": "giải thích",
+    "t": "Verb"
+  },
+  "erlauben": {
+    "m": "cho phép",
+    "t": ""
+  },
+  "ermöglichen": {
+    "m": "bật",
+    "t": ""
+  },
+  "ernst": {
+    "m": "Cao ngạo.",
+    "t": ""
+  },
+  "erreichen": {
+    "m": "đạt được",
+    "t": "Verb"
+  },
+  "erscheinen": {
+    "m": "xuất hiện",
+    "t": "Verb"
+  },
+  "erst": {
+    "m": "chỉ",
+    "t": ""
+  },
+  "erwarten": {
+    "m": "mong đợi",
+    "t": "Verb"
+  },
+  "erzählen": {
+    "m": "kể",
+    "t": "Verb"
+  },
+  "es": {
+    "m": "nó",
+    "t": "Pronomen"
+  },
+  "essen": {
+    "m": "ăn",
+    "t": "Verb"
+  },
+  "Essen": {
+    "m": "đồ ăn / ăn",
+    "t": "Nomen/Verb",
+    "a": "das"
+  },
+  "etwas": {
+    "m": "- Không phải người.",
+    "t": ""
+  },
+  "euch": {
+    "m": "các bạn (Akk./Dat.)",
+    "t": "Pronomen"
+  },
+  "euer": {
+    "m": "của các bạn",
+    "t": "Poss."
+  },
+  "europäisch": {
+    "m": "Châu Âu",
+    "t": ""
+  },
+  "fahren": {
+    "m": "lái xe",
+    "t": "Verb"
+  },
+  "fahrkarte": {
+    "m": "Vé",
+    "t": ""
+  },
+  "Fahrkarte": {
+    "m": "Vé",
+    "t": "Nomen"
+  },
+  "fahrrad": {
+    "m": "xe đạp",
+    "t": ""
+  },
+  "Fahrrad": {
+    "m": "xe đạp",
+    "t": "Nomen"
+  },
+  "fallen": {
+    "m": "rơi ngã",
+    "t": "Verb"
+  },
+  "falsch": {
+    "m": "sai",
+    "t": ""
+  },
+  "Familie": {
+    "m": "gia đình",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "fangen": {
+    "m": "Vồ mồi.",
+    "t": ""
+  },
+  "farbe": {
+    "m": "Màu sắc",
+    "t": ""
+  },
+  "Farbe": {
+    "m": "Màu sắc",
+    "t": "Nomen"
+  },
+  "februar": {
+    "m": "ThÃ¡ng Hai",
+    "t": ""
+  },
+  "Februar": {
+    "m": "ThÃ¡ng Hai",
+    "t": "Nomen"
+  },
+  "fehlen": {
+    "m": "thiếu",
+    "t": "Verb"
+  },
+  "fehler": {
+    "m": "Lỗi",
+    "t": ""
+  },
+  "Fehler": {
+    "m": "Lỗi",
+    "t": "Nomen"
+  },
+  "Fenster": {
+    "m": "cửa sổ",
+    "t": "Nomen",
+    "a": "das"
+  },
+  "fertig": {
+    "m": "Hoàn tất",
+    "t": ""
+  },
+  "fest": {
+    "m": "Bữa tiệc",
+    "t": ""
+  },
+  "feststellen": {
+    "m": "xác định",
+    "t": ""
+  },
+  "fieber": {
+    "m": "Sốt",
+    "t": ""
+  },
+  "Fieber": {
+    "m": "Sốt",
+    "t": "Nomen"
+  },
+  "film": {
+    "m": "phim",
+    "t": ""
+  },
+  "Film": {
+    "m": "phim",
+    "t": "Nomen"
+  },
+  "finden": {
+    "m": "tìm thấy",
+    "t": "Verb"
+  },
+  "finger": {
+    "m": "Phép Finger đã bắt đầu.",
+    "t": ""
+  },
+  "Finger": {
+    "m": "Phép Finger đã bắt đầu.",
+    "t": "Nomen"
+  },
+  "firma": {
+    "m": "Công ty",
+    "t": ""
+  },
+  "Firma": {
+    "m": "Công ty",
+    "t": "Nomen"
+  },
+  "fisch": {
+    "m": "Cá ",
+    "t": ""
+  },
+  "Fisch": {
+    "m": "Cá ",
+    "t": "Nomen"
+  },
+  "fit": {
+    "m": "- Khác xưa.",
+    "t": ""
+  },
+  "fleisch": {
+    "m": "Thịt",
+    "t": ""
+  },
+  "Fleisch": {
+    "m": "Thịt",
+    "t": "Nomen"
+  },
+  "fliegen": {
+    "m": "Brachycera",
+    "t": ""
+  },
+  "flughafen": {
+    "m": "sân bay",
+    "t": ""
+  },
+  "Flughafen": {
+    "m": "sân bay",
+    "t": "Nomen"
+  },
+  "flugzeug": {
+    "m": "máy bay",
+    "t": ""
+  },
+  "Flugzeug": {
+    "m": "máy bay",
+    "t": "Nomen"
+  },
+  "fluss": {
+    "m": "Sông",
+    "t": ""
+  },
+  "Fluss": {
+    "m": "Sông",
+    "t": "Nomen"
+  },
+  "flüstern": {
+    "m": "thì thầm",
+    "t": ""
+  },
+  "folge": {
+    "m": "Tập",
+    "t": ""
+  },
+  "Folge": {
+    "m": "Tập",
+    "t": "Nomen"
+  },
+  "folgen": {
+    "m": "theo sau",
+    "t": "Verb"
+  },
+  "fördern": {
+    "m": "quảng bá",
+    "t": ""
+  },
+  "formular": {
+    "m": "& Dáº¡ng thá»©c:",
+    "t": ""
+  },
+  "Formular": {
+    "m": "& Dáº¡ng thá»©c:",
+    "t": "Nomen"
+  },
+  "fortschritt": {
+    "m": "Quá trình",
+    "t": ""
+  },
+  "Fortschritt": {
+    "m": "Quá trình",
+    "t": "Nomen"
+  },
+  "foto": {
+    "m": "hình ảnh",
+    "t": ""
+  },
+  "Foto": {
+    "m": "hình ảnh",
+    "t": "Nomen"
+  },
+  "Frage": {
+    "m": "câu hỏi",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "fragen": {
+    "m": "hỏi",
+    "t": "Verb"
+  },
+  "französisch": {
+    "m": "Tiếng Pháp",
+    "t": ""
+  },
+  "Frau": {
+    "m": "người phụ nữ, vợ",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "frei": {
+    "m": "Miễn phí",
+    "t": ""
+  },
+  "freiheit": {
+    "m": "Tự do",
+    "t": ""
+  },
+  "Freiheit": {
+    "m": "Tự do",
+    "t": "Nomen"
+  },
+  "freitag": {
+    "m": "T6",
+    "t": ""
+  },
+  "Freitag": {
+    "m": "T6",
+    "t": "Nomen"
+  },
+  "fremd": {
+    "m": "ngoại quốc",
+    "t": ""
+  },
+  "freude": {
+    "m": "Hân hoan",
+    "t": ""
+  },
+  "Freude": {
+    "m": "Hân hoan",
+    "t": "Nomen"
+  },
+  "freuen": {
+    "m": "vui mừng",
+    "t": ""
+  },
+  "Freund": {
+    "m": "bạn trai",
+    "t": "Nomen",
+    "a": "der"
+  },
+  "Freundin": {
+    "m": "bạn gái",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "freundlich": {
+    "m": "Tốt bụng.",
+    "t": ""
+  },
+  "frieden": {
+    "m": "hòa bình",
+    "t": ""
+  },
+  "Frieden": {
+    "m": "hòa bình",
+    "t": "Nomen"
+  },
+  "froh": {
+    "m": "vui mừng",
+    "t": ""
+  },
+  "früh": {
+    "m": "Ealy",
+    "t": ""
+  },
+  "frühling": {
+    "m": "Mùa xuân",
+    "t": ""
+  },
+  "Frühling": {
+    "m": "Mùa xuân",
+    "t": "Nomen"
+  },
+  "frühstück": {
+    "m": "Bữa ăn sáng",
+    "t": ""
+  },
+  "Frühstück": {
+    "m": "Bữa ăn sáng",
+    "t": "Nomen"
+  },
+  "fühlen": {
+    "m": "cảm thấy",
+    "t": "Verb"
+  },
+  "führen": {
+    "m": "dẫn dắt",
+    "t": "Verb"
+  },
+  "führerschein": {
+    "m": "Bằng lái xe.",
+    "t": ""
+  },
+  "Führerschein": {
+    "m": "Bằng lái xe.",
+    "t": "Nomen"
+  },
+  "fünf": {
+    "m": "- 5...",
+    "t": ""
+  },
+  "fünfzehn": {
+    "m": "15",
+    "t": ""
+  },
+  "fünfzig": {
+    "m": "50.",
+    "t": ""
+  },
+  "funktionieren": {
+    "m": "Cả 6 con bọ đều hoạt động.",
+    "t": ""
+  },
+  "für": {
+    "m": "cho",
+    "t": "Präposition"
+  },
+  "fürchten": {
+    "m": "sợ hãi",
+    "t": ""
+  },
+  "fuß": {
+    "m": "Bàn chân",
+    "t": ""
+  },
+  "Fuß": {
+    "m": "Bàn chân",
+    "t": "Nomen"
+  },
+  "ganz": {
+    "m": "toàn bộ, rất",
+    "t": "Adj./Adv."
+  },
+  "garantieren": {
+    "m": "bảo lãnh",
+    "t": ""
+  },
+  "garten": {
+    "m": "vườn cảnh",
+    "t": ""
+  },
+  "Garten": {
+    "m": "vườn cảnh",
+    "t": "Nomen"
+  },
+  "geben": {
+    "m": "- 23? - Ừ!",
+    "t": ""
+  },
+  "gebiet": {
+    "m": "Khu vực",
+    "t": ""
+  },
+  "Gebiet": {
+    "m": "Khu vực",
+    "t": "Nomen"
+  },
+  "gebrauchen": {
+    "m": "Sử dụng ư?",
+    "t": ""
+  },
+  "gefahr": {
+    "m": "rủi ro",
+    "t": ""
+  },
+  "Gefahr": {
+    "m": "rủi ro",
+    "t": "Nomen"
+  },
+  "gefährlich": {
+    "m": "Rất nguy hiểm!",
+    "t": ""
+  },
+  "gegen": {
+    "m": "chống lại, khoảng",
+    "t": "Präposition"
+  },
+  "gegenüber": {
+    "m": "so với",
+    "t": ""
+  },
+  "gehen": {
+    "m": "đi",
+    "t": "Verb"
+  },
+  "gehören": {
+    "m": "thuộc về",
+    "t": "Verb"
+  },
+  "gelb": {
+    "m": "Vàng",
+    "t": ""
+  },
+  "Gelb": {
+    "m": "Vàng",
+    "t": "Nomen"
+  },
+  "Geld": {
+    "m": "tiền",
+    "t": "Nomen",
+    "a": "das"
+  },
+  "geldbeutel": {
+    "m": "Ví",
+    "t": ""
+  },
+  "Geldbeutel": {
+    "m": "Ví",
+    "t": "Nomen"
+  },
+  "gelten": {
+    "m": "có giá trị",
+    "t": "Verb"
+  },
+  "gemeinsam": {
+    "m": "Cùng nhau.",
+    "t": ""
+  },
+  "gemüse": {
+    "m": "Rau",
+    "t": ""
+  },
+  "Gemüse": {
+    "m": "Rau",
+    "t": "Nomen"
+  },
+  "genehmigung": {
+    "m": "Phê duyệt",
+    "t": ""
+  },
+  "Genehmigung": {
+    "m": "Phê duyệt",
+    "t": "Nomen"
+  },
+  "genug": {
+    "m": "- Kết thúc rồi!",
+    "t": ""
+  },
+  "gerade": {
+    "m": "Đường thẳng",
+    "t": ""
+  },
+  "gerechtigkeit": {
+    "m": "Công lý",
+    "t": ""
+  },
+  "Gerechtigkeit": {
+    "m": "Công lý",
+    "t": "Nomen"
+  },
+  "geschäft": {
+    "m": "Đối tác.",
+    "t": ""
+  },
+  "Geschäft": {
+    "m": "Đối tác.",
+    "t": "Nomen"
+  },
+  "geschichte": {
+    "m": "lịch sử",
+    "t": ""
+  },
+  "Geschichte": {
+    "m": "lịch sử",
+    "t": "Nomen"
+  },
+  "geschlossen": {
+    "m": "đã đóng",
+    "t": ""
+  },
+  "gesellschaft": {
+    "m": "tổ chức",
+    "t": ""
+  },
+  "Gesellschaft": {
+    "m": "tổ chức",
+    "t": "Nomen"
+  },
+  "gesetz": {
+    "m": "- Luật?",
+    "t": ""
+  },
+  "Gesetz": {
+    "m": "- Luật?",
+    "t": "Nomen"
+  },
+  "gesicht": {
+    "m": "Mặt",
+    "t": ""
+  },
+  "Gesicht": {
+    "m": "Mặt",
+    "t": "Nomen"
+  },
+  "gespräch": {
+    "m": "Cuộc hội thoại",
+    "t": ""
+  },
+  "Gespräch": {
+    "m": "Cuộc hội thoại",
+    "t": "Nomen"
+  },
+  "gestern": {
+    "m": "hôm qua",
+    "t": "Adv."
+  },
+  "gesund": {
+    "m": "Sức khỏe",
+    "t": ""
+  },
+  "gesundheit": {
+    "m": "sức khỏe",
+    "t": ""
+  },
+  "Gesundheit": {
+    "m": "sức khỏe",
+    "t": "Nomen"
+  },
+  "gewährleisten": {
+    "m": "đảm bảo",
+    "t": ""
+  },
+  "gewinn": {
+    "m": "lợi nhuận",
+    "t": ""
+  },
+  "Gewinn": {
+    "m": "lợi nhuận",
+    "t": "Nomen"
+  },
+  "gewinnen": {
+    "m": "chiến thắng",
+    "t": "Verb"
+  },
+  "glauben": {
+    "m": "tin",
+    "t": "Verb"
+  },
+  "gleichheit": {
+    "m": "Bình đẳng",
+    "t": ""
+  },
+  "Gleichheit": {
+    "m": "Bình đẳng",
+    "t": "Nomen"
+  },
+  "glück": {
+    "m": "Hạnh phúc",
+    "t": ""
+  },
+  "Glück": {
+    "m": "Hạnh phúc",
+    "t": "Nomen"
+  },
+  "glücklich": {
+    "m": "may",
+    "t": ""
+  },
+  "grau": {
+    "m": "Màu xám chuyển động",
+    "t": ""
+  },
+  "Grau": {
+    "m": "Màu xám chuyển động",
+    "t": "Nomen"
+  },
+  "groß": {
+    "m": "lớn, cao",
+    "t": "Adj."
+  },
+  "grün": {
+    "m": "Xanh lá cây",
+    "t": ""
+  },
+  "Grün": {
+    "m": "Xanh lá cây",
+    "t": "Nomen"
+  },
+  "grund": {
+    "m": "Lý do",
+    "t": ""
+  },
+  "Grund": {
+    "m": "Lý do",
+    "t": "Nomen"
+  },
+  "grundlegend": {
+    "m": "Cơ bản",
+    "t": ""
+  },
+  "günstig": {
+    "m": "Thuận Lợi",
+    "t": ""
+  },
+  "gurke": {
+    "m": "Dưa chuột",
+    "t": ""
+  },
+  "Gurke": {
+    "m": "Dưa chuột",
+    "t": "Nomen"
+  },
+  "gut": {
+    "m": "tốt, ngon",
+    "t": "Adj."
+  },
+  "haar": {
+    "m": "Lông",
+    "t": ""
+  },
+  "Haar": {
+    "m": "Lông",
+    "t": "Nomen"
+  },
+  "haben": {
+    "m": "có",
+    "t": "Verb"
+  },
+  "hälfte": {
+    "m": "Một nửa",
+    "t": ""
+  },
+  "Hälfte": {
+    "m": "Một nửa",
+    "t": "Nomen"
+  },
+  "Hallo": {
+    "m": "Chào",
+    "t": "Interj."
+  },
+  "halten": {
+    "m": "giữ",
+    "t": "Verb"
+  },
+  "haltestelle": {
+    "m": "Dừng",
+    "t": ""
+  },
+  "Haltestelle": {
+    "m": "Dừng",
+    "t": "Nomen"
+  },
+  "Hand": {
+    "m": "bàn tay",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "handeln": {
+    "m": "hành động, buôn bán",
+    "t": "Verb"
+  },
+  "handy": {
+    "m": "Điện thoại di động",
+    "t": ""
+  },
+  "Handy": {
+    "m": "Điện thoại di động",
+    "t": "Nomen"
+  },
+  "hart": {
+    "m": "Cứng",
+    "t": ""
+  },
+  "hassen": {
+    "m": "ghét",
+    "t": ""
+  },
+  "hässlich": {
+    "m": "xấu xí",
+    "t": "Adj."
+  },
+  "hast": {
+    "m": "có (bạn)",
+    "t": "Verb"
+  },
+  "hat": {
+    "m": "có (anh/chị/nó)",
+    "t": "Verb"
+  },
+  "häufig": {
+    "m": "Thường xuyên",
+    "t": ""
+  },
+  "Haus": {
+    "m": "ngôi nhà",
+    "t": "Nomen",
+    "a": "das"
+  },
+  "Hausaufgabe": {
+    "m": "bài tập về nhà",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "haut": {
+    "m": "da",
+    "t": ""
+  },
+  "Haut": {
+    "m": "da",
+    "t": "Nomen"
+  },
+  "heiraten": {
+    "m": "kết hôn",
+    "t": ""
+  },
+  "heiß": {
+    "m": "nóng",
+    "t": "Adj."
+  },
+  "heißen": {
+    "m": "tên là",
+    "t": "Verb"
+  },
+  "helfen": {
+    "m": "giúp đỡ",
+    "t": "Verb"
+  },
+  "hell": {
+    "m": "Nhạt",
+    "t": ""
+  },
+  "hemd": {
+    "m": "Áo sơ mi",
+    "t": ""
+  },
+  "Hemd": {
+    "m": "Áo sơ mi",
+    "t": "Nomen"
+  },
+  "herausfinden": {
+    "m": "tìm hiểu",
+    "t": ""
+  },
+  "herbst": {
+    "m": "Mùa thu",
+    "t": ""
+  },
+  "Herbst": {
+    "m": "Mùa thu",
+    "t": "Nomen"
+  },
+  "herstellen": {
+    "m": "Sản xuất",
+    "t": ""
+  },
+  "herz": {
+    "m": "& Header",
+    "t": ""
+  },
+  "Herz": {
+    "m": "& Header",
+    "t": "Nomen"
+  },
+  "heute": {
+    "m": "hôm nay",
+    "t": "Adv."
+  },
+  "hier": {
+    "m": "Ông ấy ở đây.",
+    "t": ""
+  },
+  "hiểu": {
+    "m": "hiểu",
+    "t": "Verb"
+  },
+  "himmel": {
+    "m": "Trời",
+    "t": ""
+  },
+  "Himmel": {
+    "m": "Trời",
+    "t": "Nomen"
+  },
+  "hindern": {
+    "m": "ngăn chặn",
+    "t": ""
+  },
+  "hinlegen": {
+    "m": "Nằm xuống!",
+    "t": ""
+  },
+  "hinsetzen": {
+    "m": "- Ngồi xuống!",
+    "t": ""
+  },
+  "hinten": {
+    "m": "lùi",
+    "t": ""
+  },
+  "hinter": {
+    "m": "sau",
+    "t": "Präposition"
+  },
+  "hoch": {
+    "m": "cao",
+    "t": "Adj."
+  },
+  "hoffentlich": {
+    "m": "Hi vọng là vậy.",
+    "t": ""
+  },
+  "hoffnung": {
+    "m": "Mong",
+    "t": ""
+  },
+  "Hoffnung": {
+    "m": "Mong",
+    "t": "Nomen"
+  },
+  "höflich": {
+    "m": "lịch sự",
+    "t": ""
+  },
+  "hören": {
+    "m": "nghe",
+    "t": "Verb"
+  },
+  "hose": {
+    "m": "Quần",
+    "t": ""
+  },
+  "Hose": {
+    "m": "Quần",
+    "t": "Nomen"
+  },
+  "hübsch": {
+    "m": "- Tớ thích bộ váy của cậu lắm. - Cảm ơn cậu.",
+    "t": ""
+  },
+  "hund": {
+    "m": "chó",
+    "t": ""
+  },
+  "Hund": {
+    "m": "chó",
+    "t": "Nomen"
+  },
+  "hundert": {
+    "m": "100",
+    "t": ""
+  },
+  "hungrig": {
+    "m": "\"Thèm quá\"",
+    "t": ""
+  },
+  "husten": {
+    "m": "Kính của tôi có sao không?",
+    "t": ""
+  },
+  "Husten": {
+    "m": "Kính của tôi có sao không?",
+    "t": "Nomen"
+  },
+  "ich": {
+    "m": "tôi",
+    "t": "Pronomen"
+  },
+  "idee": {
+    "m": "Ý tưởng",
+    "t": ""
+  },
+  "Idee": {
+    "m": "Ý tưởng",
+    "t": "Nomen"
+  },
+  "ihm": {
+    "m": "anh ấy/nó (Dat.)",
+    "t": "Pronomen"
+  },
+  "ihn": {
+    "m": "anh ấy (Akk.)",
+    "t": "Pronomen"
+  },
+  "ihnen": {
+    "m": "họ/Ngài (Dat.)",
+    "t": "Pronomen"
+  },
+  "ihr": {
+    "m": "các bạn, của cô ấy / họ / Ngài",
+    "t": "Pronomen"
+  },
+  "immer": {
+    "m": "luôn luôn",
+    "t": "Adv."
+  },
+  "in": {
+    "m": "trong",
+    "t": "Präposition"
+  },
+  "information": {
+    "m": "ThÃ´ng tin",
+    "t": ""
+  },
+  "Information": {
+    "m": "ThÃ´ng tin",
+    "t": "Nomen"
+  },
+  "inhalt": {
+    "m": "Nội dung",
+    "t": ""
+  },
+  "Inhalt": {
+    "m": "Nội dung",
+    "t": "Nomen"
+  },
+  "interessant": {
+    "m": "Hợp nhất",
+    "t": ""
+  },
+  "interessieren": {
+    "m": "quan tâm",
+    "t": "Verb"
+  },
+  "international": {
+    "m": "Quốc tế",
+    "t": ""
+  },
+  "internet": {
+    "m": "Nháº­p tÃªn",
+    "t": ""
+  },
+  "Internet": {
+    "m": "Nháº­p tÃªn",
+    "t": "Nomen"
+  },
+  "investieren": {
+    "m": "Đầu tư",
+    "t": ""
+  },
+  "ist": {
+    "m": "là, thì (sein)",
+    "t": "Verb"
+  },
+  "ja": {
+    "m": "vâng",
+    "t": ""
+  },
+  "Ja": {
+    "m": "Vâng, Có",
+    "t": "Interj."
+  },
+  "jacke": {
+    "m": "Áo jacket.",
+    "t": ""
+  },
+  "Jacke": {
+    "m": "Áo jacket.",
+    "t": "Nomen"
+  },
+  "Jahr": {
+    "m": "năm",
+    "t": "Nomen",
+    "a": "das"
+  },
+  "jahrhundert": {
+    "m": "thế kỷ",
+    "t": ""
+  },
+  "Jahrhundert": {
+    "m": "thế kỷ",
+    "t": "Nomen"
+  },
+  "januar": {
+    "m": "ThÃ¡ng GiÃªng",
+    "t": ""
+  },
+  "Januar": {
+    "m": "ThÃ¡ng GiÃªng",
+    "t": "Nomen"
+  },
+  "jeder": {
+    "m": "mỗi",
+    "t": ""
+  },
+  "jedoch": {
+    "m": "Thế mà...",
+    "t": ""
+  },
+  "jemand": {
+    "m": "Do một người.",
+    "t": ""
+  },
+  "jener": {
+    "m": "của",
+    "t": ""
+  },
+  "jetzt": {
+    "m": "bây giờ",
+    "t": "Adv."
+  },
+  "job": {
+    "m": "Công việc?",
+    "t": ""
+  },
+  "Job": {
+    "m": "Công việc?",
+    "t": "Nomen"
+  },
+  "juli": {
+    "m": "ThÃ¡ng Báº£y",
+    "t": ""
+  },
+  "Juli": {
+    "m": "ThÃ¡ng Báº£y",
+    "t": "Nomen"
+  },
+  "jung": {
+    "m": "trẻ",
+    "t": "Adj."
+  },
+  "juni": {
+    "m": "Paris",
+    "t": ""
+  },
+  "Juni": {
+    "m": "Paris",
+    "t": "Nomen"
+  },
+  "Kaffee": {
+    "m": "cà phê",
+    "t": "Nomen",
+    "a": "der"
+  },
+  "kalt": {
+    "m": "lạnh",
+    "t": "Adj."
+  },
+  "kartoffel": {
+    "m": "Khoai tây",
+    "t": ""
+  },
+  "Kartoffel": {
+    "m": "Khoai tây",
+    "t": "Nomen"
+  },
+  "katze": {
+    "m": "mèo",
+    "t": ""
+  },
+  "Katze": {
+    "m": "mèo",
+    "t": "Nomen"
+  },
+  "kaufen": {
+    "m": "mua",
+    "t": "Verb"
+  },
+  "kein": {
+    "m": "không (m./n.)",
+    "t": "Artikel/Neg."
+  },
+  "keine": {
+    "m": "không (f./plural)",
+    "t": "Artikel/Neg."
+  },
+  "kennen": {
+    "m": "biết (ai/cái gì)",
+    "t": "Verb"
+  },
+  "kennenlernen": {
+    "m": "Không cần làm quen đâu. Gì cơ?",
+    "t": ""
+  },
+  "không": {
+    "m": "không",
+    "t": "Partikel"
+  },
+  "Kind": {
+    "m": "đứa trẻ",
+    "t": "Nomen",
+    "a": "das"
+  },
+  "kirche": {
+    "m": "nhà thờ",
+    "t": ""
+  },
+  "Kirche": {
+    "m": "nhà thờ",
+    "t": "Nomen"
+  },
+  "klassisch": {
+    "m": "Cơ bản",
+    "t": ""
+  },
+  "kleid": {
+    "m": "Áo...",
+    "t": ""
+  },
+  "Kleid": {
+    "m": "Áo...",
+    "t": "Nomen"
+  },
+  "kleidung": {
+    "m": "Trang phục",
+    "t": ""
+  },
+  "Kleidung": {
+    "m": "Trang phục",
+    "t": "Nomen"
+  },
+  "klein": {
+    "m": "nhỏ",
+    "t": "Adj."
+  },
+  "klettern": {
+    "m": "Trốn! trốn! lên cây mau!",
+    "t": ""
+  },
+  "klima": {
+    "m": "Khí hậu",
+    "t": ""
+  },
+  "Klima": {
+    "m": "Khí hậu",
+    "t": "Nomen"
+  },
+  "knochen": {
+    "m": "Xương",
+    "t": ""
+  },
+  "Knochen": {
+    "m": "Xương",
+    "t": "Nomen"
+  },
+  "kochen": {
+    "m": "Ẩm thực",
+    "t": ""
+  },
+  "kollege": {
+    "m": "Đồng nghiệp.",
+    "t": ""
+  },
+  "Kollege": {
+    "m": "Đồng nghiệp.",
+    "t": "Nomen"
+  },
+  "komisch": {
+    "m": "Uh, lạ thật.",
+    "t": ""
+  },
+  "kommen": {
+    "m": "đến",
+    "t": "Verb"
+  },
+  "komplex": {
+    "m": "Nhiều vị.",
+    "t": ""
+  },
+  "kompliziert": {
+    "m": "Phức tạp lắm?",
+    "t": ""
+  },
+  "konkurrenz": {
+    "m": "Cạnh tranh",
+    "t": ""
+  },
+  "Konkurrenz": {
+    "m": "Cạnh tranh",
+    "t": "Nomen"
+  },
+  "können": {
+    "m": "có thể",
+    "t": "Verb"
+  },
+  "konsequenz": {
+    "m": "Hậu quả",
+    "t": ""
+  },
+  "Konsequenz": {
+    "m": "Hậu quả",
+    "t": "Nomen"
+  },
+  "kontakt": {
+    "m": "Liên hệ",
+    "t": ""
+  },
+  "Kontakt": {
+    "m": "Liên hệ",
+    "t": "Nomen"
+  },
+  "konto": {
+    "m": "Tài khoản",
+    "t": ""
+  },
+  "Konto": {
+    "m": "Tài khoản",
+    "t": "Nomen"
+  },
+  "kontrollieren": {
+    "m": "Bị kiểm soát .",
+    "t": ""
+  },
+  "Kopf": {
+    "m": "đầu",
+    "t": "Nomen",
+    "a": "der"
+  },
+  "kosten": {
+    "m": "Chi phí",
+    "t": ""
+  },
+  "kostenlos": {
+    "m": "- Miễn phí?",
+    "t": ""
+  },
+  "krankenhaus": {
+    "m": "bệnh viện",
+    "t": ""
+  },
+  "Krankenhaus": {
+    "m": "bệnh viện",
+    "t": "Nomen"
+  },
+  "krankheit": {
+    "m": "Bệnh tật",
+    "t": ""
+  },
+  "Krankheit": {
+    "m": "Bệnh tật",
+    "t": "Nomen"
+  },
+  "krieg": {
+    "m": "Chiến tranh",
+    "t": ""
+  },
+  "Krieg": {
+    "m": "Chiến tranh",
+    "t": "Nomen"
+  },
+  "kritisch": {
+    "m": "Cực kỳ nghiêm trọng.",
+    "t": ""
+  },
+  "kritisieren": {
+    "m": "phê bình",
+    "t": ""
+  },
+  "küche": {
+    "m": "Bếp",
+    "t": ""
+  },
+  "Küche": {
+    "m": "Bếp",
+    "t": "Nomen"
+  },
+  "kuchen": {
+    "m": "Bánh ngọt",
+    "t": ""
+  },
+  "Kuchen": {
+    "m": "Bánh ngọt",
+    "t": "Nomen"
+  },
+  "kühl": {
+    "m": "Nó ghi gì?",
+    "t": ""
+  },
+  "kultur": {
+    "m": "văn hóa",
+    "t": ""
+  },
+  "Kultur": {
+    "m": "văn hóa",
+    "t": "Nomen"
+  },
+  "kurz": {
+    "m": "Ngắn",
+    "t": ""
+  },
+  "lachen": {
+    "m": "cười",
+    "t": ""
+  },
+  "laden": {
+    "m": "Tải",
+    "t": ""
+  },
+  "Laden": {
+    "m": "Tải",
+    "t": "Nomen"
+  },
+  "lampe": {
+    "m": "Đèn",
+    "t": ""
+  },
+  "Lampe": {
+    "m": "Đèn",
+    "t": "Nomen"
+  },
+  "Land": {
+    "m": "đất nước, nông thôn",
+    "t": "Nomen",
+    "a": "das"
+  },
+  "lang": {
+    "m": "Dài",
+    "t": ""
+  },
+  "langsam": {
+    "m": "chậm",
+    "t": "Adj."
+  },
+  "langweilen": {
+    "m": "chán",
+    "t": ""
+  },
+  "langweilig": {
+    "m": "Chán",
+    "t": ""
+  },
+  "lassen": {
+    "m": "hàn",
+    "t": ""
+  },
+  "laufen": {
+    "m": "chạy",
+    "t": "Verb"
+  },
+  "laut": {
+    "m": "Chạy nào.",
+    "t": ""
+  },
+  "leben": {
+    "m": "sống",
+    "t": "Verb"
+  },
+  "leer": {
+    "m": "Anh ấy là nhân vật lớn trong giới nha sĩ",
+    "t": ""
+  },
+  "legen": {
+    "m": "đặt để",
+    "t": "Verb"
+  },
+  "lehrer": {
+    "m": "Giáo viên",
+    "t": ""
+  },
+  "Lehrer": {
+    "m": "Giáo viên",
+    "t": "Nomen"
+  },
+  "leicht": {
+    "m": "Mảnh",
+    "t": ""
+  },
+  "leider": {
+    "m": "unfortunately",
+    "t": ""
+  },
+  "leise": {
+    "m": "Anh hiểu mà.",
+    "t": ""
+  },
+  "lernen": {
+    "m": "học",
+    "t": "Verb"
+  },
+  "lesen": {
+    "m": "đọc",
+    "t": "Verb"
+  },
+  "leute": {
+    "m": "Người",
+    "t": ""
+  },
+  "Leute": {
+    "m": "Người",
+    "t": "Nomen"
+  },
+  "lieb": {
+    "m": "ngọt",
+    "t": ""
+  },
+  "liebe": {
+    "m": "Tình yêu vĩnh cửu.",
+    "t": ""
+  },
+  "Liebe": {
+    "m": "Tình yêu vĩnh cửu.",
+    "t": "Nomen"
+  },
+  "lieben": {
+    "m": "~I will always love you~",
+    "t": ""
+  },
+  "lied": {
+    "m": "Bài hát",
+    "t": ""
+  },
+  "Lied": {
+    "m": "Bài hát",
+    "t": "Nomen"
+  },
+  "liefern": {
+    "m": "giao hàng",
+    "t": ""
+  },
+  "liegen": {
+    "m": "nằm",
+    "t": "Verb"
+  },
+  "links": {
+    "m": "TRÁI",
+    "t": ""
+  },
+  "locker": {
+    "m": "Rời",
+    "t": ""
+  },
+  "lösen": {
+    "m": "Bắn!",
+    "t": ""
+  },
+  "loslassen": {
+    "m": "Anh phải bỏ qua.",
+    "t": ""
+  },
+  "lösung": {
+    "m": "Giải pháp?",
+    "t": ""
+  },
+  "Lösung": {
+    "m": "Giải pháp?",
+    "t": "Nomen"
+  },
+  "lustig": {
+    "m": "Buồn cười lắm, phải không?",
+    "t": ""
+  },
+  "machen": {
+    "m": "làm",
+    "t": "Verb"
+  },
+  "mai": {
+    "m": "Tháng Năm",
+    "t": ""
+  },
+  "Mai": {
+    "m": "Tháng Năm",
+    "t": "Nomen"
+  },
+  "man": {
+    "m": "Man...",
+    "t": ""
+  },
+  "manche": {
+    "m": "Một số?",
+    "t": ""
+  },
+  "manchmal": {
+    "m": "đôi khi",
+    "t": "Adv."
+  },
+  "Mann": {
+    "m": "người đàn ông",
+    "t": "Nomen",
+    "a": "der"
+  },
+  "mantel": {
+    "m": "Áo măng tô",
+    "t": ""
+  },
+  "Mantel": {
+    "m": "Áo măng tô",
+    "t": "Nomen"
+  },
+  "markt": {
+    "m": "chợ",
+    "t": ""
+  },
+  "Markt": {
+    "m": "chợ",
+    "t": "Nomen"
+  },
+  "märz": {
+    "m": "Tháng ba",
+    "t": ""
+  },
+  "März": {
+    "m": "Tháng ba",
+    "t": "Nomen"
+  },
+  "maßnahme": {
+    "m": "Hành động",
+    "t": ""
+  },
+  "Maßnahme": {
+    "m": "Hành động",
+    "t": "Nomen"
+  },
+  "medizin": {
+    "m": "Y học",
+    "t": ""
+  },
+  "Medizin": {
+    "m": "Y học",
+    "t": "Nomen"
+  },
+  "meer": {
+    "m": "biển",
+    "t": ""
+  },
+  "Meer": {
+    "m": "biển",
+    "t": "Nomen"
+  },
+  "mehr": {
+    "m": "Thêm",
+    "t": ""
+  },
+  "mein": {
+    "m": "của tôi",
+    "t": "Poss."
+  },
+  "meinen": {
+    "m": "ý là",
+    "t": "Verb"
+  },
+  "meinung": {
+    "m": "Nghĩ gì thế?",
+    "t": ""
+  },
+  "Meinung": {
+    "m": "Nghĩ gì thế?",
+    "t": "Nomen"
+  },
+  "meist": {
+    "m": "chủ yếu",
+    "t": ""
+  },
+  "meistens": {
+    "m": "- Đa phần là ổn...",
+    "t": ""
+  },
+  "mensch": {
+    "m": "loài người",
+    "t": ""
+  },
+  "Mensch": {
+    "m": "loài người",
+    "t": "Nomen"
+  },
+  "merken": {
+    "m": "Ghi nhớ",
+    "t": ""
+  },
+  "merkmal": {
+    "m": "Đặc trưng",
+    "t": ""
+  },
+  "Merkmal": {
+    "m": "Đặc trưng",
+    "t": "Nomen"
+  },
+  "methode": {
+    "m": "Phương pháp",
+    "t": ""
+  },
+  "Methode": {
+    "m": "Phương pháp",
+    "t": "Nomen"
+  },
+  "mich": {
+    "m": "tôi (Akk.)",
+    "t": "Pronomen"
+  },
+  "mieten": {
+    "m": "tiền thuê",
+    "t": ""
+  },
+  "Milch": {
+    "m": "sữa",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "million": {
+    "m": "triệu",
+    "t": ""
+  },
+  "Million": {
+    "m": "triệu",
+    "t": "Nomen"
+  },
+  "mindestens": {
+    "m": "Ít nhất",
+    "t": ""
+  },
+  "minute": {
+    "m": "phút",
+    "t": ""
+  },
+  "Minute": {
+    "m": "phút",
+    "t": "Nomen"
+  },
+  "mir": {
+    "m": "tôi (Dat.)",
+    "t": "Pronomen"
+  },
+  "mit": {
+    "m": "với",
+    "t": "Präposition"
+  },
+  "mittag": {
+    "m": "Trưa",
+    "t": ""
+  },
+  "Mittag": {
+    "m": "Trưa",
+    "t": "Nomen"
+  },
+  "mittagessen": {
+    "m": "bữa ăn trưa",
+    "t": ""
+  },
+  "Mittagessen": {
+    "m": "bữa ăn trưa",
+    "t": "Nomen"
+  },
+  "mittwoch": {
+    "m": "Thá»© TÆ°",
+    "t": ""
+  },
+  "Mittwoch": {
+    "m": "Thá»© TÆ°",
+    "t": "Nomen"
+  },
+  "mô tả": {
+    "m": "mô tả",
+    "t": "Verb"
+  },
+  "möchten": {
+    "m": "muốn (lịch sự)",
+    "t": "Verb"
+  },
+  "modern": {
+    "m": "hiện đại",
+    "t": ""
+  },
+  "mögen": {
+    "m": "thích",
+    "t": "Verb"
+  },
+  "möglich": {
+    "m": "- Có thể.",
+    "t": ""
+  },
+  "Monat": {
+    "m": "tháng",
+    "t": "Nomen",
+    "a": "der"
+  },
+  "mond": {
+    "m": "Mặt Trăng",
+    "t": ""
+  },
+  "Mond": {
+    "m": "Mặt Trăng",
+    "t": "Nomen"
+  },
+  "montag": {
+    "m": "T2",
+    "t": ""
+  },
+  "Montag": {
+    "m": "T2",
+    "t": "Nomen"
+  },
+  "morgen": {
+    "m": "ngày mai / buổi sáng",
+    "t": "Adv./Nomen"
+  },
+  "müde": {
+    "m": "Chỉ mệt thôi.",
+    "t": ""
+  },
+  "mund": {
+    "m": "Bằng miệng cơ.",
+    "t": ""
+  },
+  "Mund": {
+    "m": "Bằng miệng cơ.",
+    "t": "Nomen"
+  },
+  "museum": {
+    "m": "bảo tàng",
+    "t": ""
+  },
+  "Museum": {
+    "m": "bảo tàng",
+    "t": "Nomen"
+  },
+  "musik": {
+    "m": "\"Thưa Thầy, hãy dạy chúng tôi cầu nguyện giống như John đã dạy các môn đồ của ổng.\"",
+    "t": ""
+  },
+  "Musik": {
+    "m": "\"Thưa Thầy, hãy dạy chúng tôi cầu nguyện giống như John đã dạy các môn đồ của ổng.\"",
+    "t": "Nomen"
+  },
+  "muskel": {
+    "m": "mô cơ",
+    "t": ""
+  },
+  "Muskel": {
+    "m": "mô cơ",
+    "t": "Nomen"
+  },
+  "müssen": {
+    "m": "phải",
+    "t": "Verb"
+  },
+  "Mutter": {
+    "m": "mẹ",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "nach": {
+    "m": "sau, đến (thành phố...)",
+    "t": "Präposition"
+  },
+  "nachbar": {
+    "m": "Hàng xóm",
+    "t": ""
+  },
+  "Nachbar": {
+    "m": "Hàng xóm",
+    "t": "Nomen"
+  },
+  "nachdem": {
+    "m": "- Sau...",
+    "t": ""
+  },
+  "nachfrage": {
+    "m": "Nhu cầu",
+    "t": ""
+  },
+  "Nachfrage": {
+    "m": "Nhu cầu",
+    "t": "Nomen"
+  },
+  "nächst": {
+    "m": "tiếp theo",
+    "t": ""
+  },
+  "Nacht": {
+    "m": "đêm",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "nachteil": {
+    "m": "Nhược điểm",
+    "t": ""
+  },
+  "Nachteil": {
+    "m": "Nhược điểm",
+    "t": "Nomen"
+  },
+  "nah": {
+    "m": "Gần",
+    "t": ""
+  },
+  "name": {
+    "m": "Tên",
+    "t": ""
+  },
+  "Name": {
+    "m": "Tên",
+    "t": "Nomen"
+  },
+  "nase": {
+    "m": "Mũi",
+    "t": ""
+  },
+  "Nase": {
+    "m": "Mũi",
+    "t": "Nomen"
+  },
+  "nass": {
+    "m": "Ướt",
+    "t": ""
+  },
+  "natur": {
+    "m": "Tự nhiên",
+    "t": ""
+  },
+  "Natur": {
+    "m": "Tự nhiên",
+    "t": "Nomen"
+  },
+  "natürlich": {
+    "m": "Tất nhiên. Tất nhiên.",
+    "t": ""
+  },
+  "neben": {
+    "m": "gần",
+    "t": ""
+  },
+  "negativ": {
+    "m": "ÂM TÍNH",
+    "t": ""
+  },
+  "nehmen": {
+    "m": "lấy",
+    "t": "Verb"
+  },
+  "nein": {
+    "m": "không",
+    "t": ""
+  },
+  "Nein": {
+    "m": "Không",
+    "t": "Interj."
+  },
+  "nennen": {
+    "m": "gọi tên",
+    "t": "Verb"
+  },
+  "nervös": {
+    "m": "- Ừ.",
+    "t": ""
+  },
+  "nett": {
+    "m": "Hay lắm.",
+    "t": ""
+  },
+  "netzwerk": {
+    "m": "Mạng",
+    "t": ""
+  },
+  "Netzwerk": {
+    "m": "Mạng",
+    "t": "Nomen"
+  },
+  "neu": {
+    "m": "mới",
+    "t": "Adj."
+  },
+  "neun": {
+    "m": "chín",
+    "t": ""
+  },
+  "neunzehn": {
+    "m": "Mười chín...",
+    "t": ""
+  },
+  "neunzig": {
+    "m": "- Chín mươi.",
+    "t": ""
+  },
+  "nicht": {
+    "m": "không",
+    "t": "Partikel"
+  },
+  "nichts": {
+    "m": "- Chẳng sao cả.",
+    "t": ""
+  },
+  "nie": {
+    "m": "không bao giờ",
+    "t": "Adv."
+  },
+  "niedrig": {
+    "m": "thấp",
+    "t": "Adj."
+  },
+  "niemand": {
+    "m": "Không có ai",
+    "t": ""
+  },
+  "noch": {
+    "m": "- Là tạm thời thôi",
+    "t": ""
+  },
+  "normal": {
+    "m": "Không nhận lại",
+    "t": ""
+  },
+  "normalerweise": {
+    "m": "Khi ngủ anh thường ngáy mà",
+    "t": ""
+  },
+  "nötig": {
+    "m": "cần thiết",
+    "t": ""
+  },
+  "notwendig": {
+    "m": "Cần thiết ư?",
+    "t": ""
+  },
+  "november": {
+    "m": "ThÃ¡ng MÆ°á»i Má»t",
+    "t": ""
+  },
+  "November": {
+    "m": "ThÃ¡ng MÆ°á»i Má»t",
+    "t": "Nomen"
+  },
+  "nudel": {
+    "m": "Mì sợi",
+    "t": ""
+  },
+  "Nudel": {
+    "m": "Mì sợi",
+    "t": "Nomen"
+  },
+  "null": {
+    "m": "Mức 0.",
+    "t": ""
+  },
+  "nummer": {
+    "m": "Tên",
+    "t": ""
+  },
+  "Nummer": {
+    "m": "Tên",
+    "t": "Nomen"
+  },
+  "nur": {
+    "m": "Chỉ",
+    "t": ""
+  },
+  "ob": {
+    "m": "Sông Obi",
+    "t": ""
+  },
+  "oben": {
+    "m": "Vút bay",
+    "t": ""
+  },
+  "obst": {
+    "m": "trái cây",
+    "t": ""
+  },
+  "Obst": {
+    "m": "trái cây",
+    "t": "Nomen"
+  },
+  "obwohl": {
+    "m": "Chỉ lấy những thứ...",
+    "t": ""
+  },
+  "oder": {
+    "m": "hoặc",
+    "t": "Konjunktion"
+  },
+  "offen": {
+    "m": "mở:",
+    "t": ""
+  },
+  "öffentlich": {
+    "m": "& Công cộng",
+    "t": ""
+  },
+  "öffnen": {
+    "m": "mở",
+    "t": ""
+  },
+  "oft": {
+    "m": "thường xuyên",
+    "t": "Adv."
+  },
+  "ohne": {
+    "m": "không có",
+    "t": "Präposition"
+  },
+  "ohr": {
+    "m": "tai",
+    "t": ""
+  },
+  "Ohr": {
+    "m": "tai",
+    "t": "Nomen"
+  },
+  "oktober": {
+    "m": "ThÃ¡ng MÆ°á»i",
+    "t": ""
+  },
+  "Oktober": {
+    "m": "ThÃ¡ng MÆ°á»i",
+    "t": "Nomen"
+  },
+  "orange": {
+    "m": "Cam",
+    "t": ""
+  },
+  "Orange": {
+    "m": "Cam",
+    "t": "Nomen"
+  },
+  "ordnung": {
+    "m": "Thứ tự",
+    "t": ""
+  },
+  "Ordnung": {
+    "m": "Thứ tự",
+    "t": "Nomen"
+  },
+  "organisieren": {
+    "m": "Tổ chức",
+    "t": ""
+  },
+  "partei": {
+    "m": "Đảng phái chính trị",
+    "t": ""
+  },
+  "Partei": {
+    "m": "Đảng phái chính trị",
+    "t": "Nomen"
+  },
+  "pass": {
+    "m": "xem!",
+    "t": ""
+  },
+  "Pass": {
+    "m": "xem!",
+    "t": "Nomen"
+  },
+  "passen": {
+    "m": "Mở đi.",
+    "t": ""
+  },
+  "pferd": {
+    "m": "mã",
+    "t": ""
+  },
+  "Pferd": {
+    "m": "mã",
+    "t": "Nomen"
+  },
+  "pflicht": {
+    "m": "Thách đố đi.",
+    "t": ""
+  },
+  "Pflicht": {
+    "m": "Thách đố đi.",
+    "t": "Nomen"
+  },
+  "plan": {
+    "m": "Kế hoạch",
+    "t": ""
+  },
+  "Plan": {
+    "m": "Kế hoạch",
+    "t": "Nomen"
+  },
+  "planen": {
+    "m": "Kế hoạch",
+    "t": ""
+  },
+  "platz": {
+    "m": "Quảng trường",
+    "t": ""
+  },
+  "Platz": {
+    "m": "Quảng trường",
+    "t": "Nomen"
+  },
+  "plötzlich": {
+    "m": "đột ngột",
+    "t": ""
+  },
+  "politik": {
+    "m": "Chính trị",
+    "t": ""
+  },
+  "Politik": {
+    "m": "Chính trị",
+    "t": "Nomen"
+  },
+  "polizist": {
+    "m": "Cảnh sát.",
+    "t": ""
+  },
+  "Polizist": {
+    "m": "Cảnh sát.",
+    "t": "Nomen"
+  },
+  "positiv": {
+    "m": "DƯƠNG TÍNH",
+    "t": ""
+  },
+  "preis": {
+    "m": "Giá",
+    "t": ""
+  },
+  "Preis": {
+    "m": "Giá",
+    "t": "Nomen"
+  },
+  "problem": {
+    "m": "- có vấn đề.",
+    "t": ""
+  },
+  "Problem": {
+    "m": "- có vấn đề.",
+    "t": "Nomen"
+  },
+  "Probleme": {
+    "m": "vấn đề",
+    "t": "Nomen",
+    "a": "das"
+  },
+  "profitieren": {
+    "m": "lợi ích",
+    "t": ""
+  },
+  "prozent": {
+    "m": "Phần trăm",
+    "t": ""
+  },
+  "Prozent": {
+    "m": "Phần trăm",
+    "t": "Nomen"
+  },
+  "prozess": {
+    "m": "thủ tục",
+    "t": ""
+  },
+  "Prozess": {
+    "m": "thủ tục",
+    "t": "Nomen"
+  },
+  "prüfen": {
+    "m": "\"Dự thính\" ư?",
+    "t": ""
+  },
+  "prüfung": {
+    "m": "Thử thách á hả?",
+    "t": ""
+  },
+  "Prüfung": {
+    "m": "Thử thách á hả?",
+    "t": "Nomen"
+  },
+  "pünktlich": {
+    "m": "Đúng giờ phết.",
+    "t": ""
+  },
+  "putzen": {
+    "m": "- Làm đi.",
+    "t": ""
+  },
+  "rathaus": {
+    "m": "Tòa thị chính",
+    "t": ""
+  },
+  "Rathaus": {
+    "m": "Tòa thị chính",
+    "t": "Nomen"
+  },
+  "räumen": {
+    "m": "bỏ trống",
+    "t": ""
+  },
+  "reagieren": {
+    "m": "trả lời (1)",
+    "t": ""
+  },
+  "recht": {
+    "m": "Luật pháp",
+    "t": ""
+  },
+  "Recht": {
+    "m": "Luật pháp",
+    "t": "Nomen"
+  },
+  "rechts": {
+    "m": "PHẢI",
+    "t": ""
+  },
+  "reden": {
+    "m": "nói chuyện",
+    "t": "Verb"
+  },
+  "reduzieren": {
+    "m": "giảm",
+    "t": ""
+  },
+  "regelung": {
+    "m": "Chính sách",
+    "t": ""
+  },
+  "Regelung": {
+    "m": "Chính sách",
+    "t": "Nomen"
+  },
+  "regenschirm": {
+    "m": "Dù",
+    "t": ""
+  },
+  "Regenschirm": {
+    "m": "Dù",
+    "t": "Nomen"
+  },
+  "regierung": {
+    "m": "Chính phủ",
+    "t": ""
+  },
+  "Regierung": {
+    "m": "Chính phủ",
+    "t": "Nomen"
+  },
+  "regulieren": {
+    "m": "quy định",
+    "t": ""
+  },
+  "reis": {
+    "m": "lúa",
+    "t": ""
+  },
+  "Reis": {
+    "m": "lúa",
+    "t": "Nomen"
+  },
+  "reisen": {
+    "m": "Du lịch",
+    "t": ""
+  },
+  "relevant": {
+    "m": "có liên quan",
+    "t": ""
+  },
+  "religion": {
+    "m": "tín ngưỡng",
+    "t": ""
+  },
+  "Religion": {
+    "m": "tín ngưỡng",
+    "t": "Nomen"
+  },
+  "rennen": {
+    "m": "Chạy!",
+    "t": ""
+  },
+  "reparieren": {
+    "m": "sửa chữa",
+    "t": ""
+  },
+  "restaurant": {
+    "m": "Nhà hàng",
+    "t": ""
+  },
+  "Restaurant": {
+    "m": "Nhà hàng",
+    "t": "Nomen"
+  },
+  "rezept": {
+    "m": "VERSCHREIBUNG",
+    "t": ""
+  },
+  "Rezept": {
+    "m": "VERSCHREIBUNG",
+    "t": "Nomen"
+  },
+  "richtig": {
+    "m": "- Chính xác.",
+    "t": ""
+  },
+  "rot": {
+    "m": "Đỏ",
+    "t": ""
+  },
+  "Rot": {
+    "m": "Đỏ",
+    "t": "Nomen"
+  },
+  "rücken": {
+    "m": "Quay lại",
+    "t": ""
+  },
+  "Rücken": {
+    "m": "Quay lại",
+    "t": "Nomen"
+  },
+  "rufen": {
+    "m": "gọi",
+    "t": ""
+  },
+  "ruhig": {
+    "m": "Dừng",
+    "t": ""
+  },
+  "saft": {
+    "m": "Nước đây.",
+    "t": ""
+  },
+  "Saft": {
+    "m": "Nước đây.",
+    "t": "Nomen"
+  },
+  "sagen": {
+    "m": "nói",
+    "t": "Verb"
+  },
+  "salat": {
+    "m": "Salad?",
+    "t": ""
+  },
+  "Salat": {
+    "m": "Salad?",
+    "t": "Nomen"
+  },
+  "sammeln": {
+    "m": "Thu",
+    "t": ""
+  },
+  "samstag": {
+    "m": "Thá»© Báº£y",
+    "t": ""
+  },
+  "Samstag": {
+    "m": "Thá»© Báº£y",
+    "t": "Nomen"
+  },
+  "satt": {
+    "m": "thỏa mãn",
+    "t": ""
+  },
+  "Satz": {
+    "m": "câu",
+    "t": "Nomen",
+    "a": "der"
+  },
+  "schaffen": {
+    "m": "tạo ra, làm được",
+    "t": "Verb"
+  },
+  "scheinen": {
+    "m": "có vẻ, chiếu sáng",
+    "t": "Verb"
+  },
+  "schicken": {
+    "m": "Gửi",
+    "t": ""
+  },
+  "schiff": {
+    "m": "Tàu thủy",
+    "t": ""
+  },
+  "Schiff": {
+    "m": "Tàu thủy",
+    "t": "Nomen"
+  },
+  "schlafen": {
+    "m": "ngủ",
+    "t": "Verb"
+  },
+  "schlafzimmer": {
+    "m": "Phòng ngủ",
+    "t": ""
+  },
+  "Schlafzimmer": {
+    "m": "Phòng ngủ",
+    "t": "Nomen"
+  },
+  "schlecht": {
+    "m": "tệ, xấu",
+    "t": "Adj."
+  },
+  "schließen": {
+    "m": "đóng lại",
+    "t": "Verb"
+  },
+  "schließlich": {
+    "m": "cuối cùng",
+    "t": ""
+  },
+  "schlüssel": {
+    "m": "Chìa khóa",
+    "t": ""
+  },
+  "Schlüssel": {
+    "m": "Chìa khóa",
+    "t": "Nomen"
+  },
+  "schmal": {
+    "m": "Cô đặc",
+    "t": ""
+  },
+  "schmerz": {
+    "m": "đau",
+    "t": ""
+  },
+  "Schmerz": {
+    "m": "đau",
+    "t": "Nomen"
+  },
+  "schnee": {
+    "m": "tuyết",
+    "t": ""
+  },
+  "Schnee": {
+    "m": "tuyết",
+    "t": "Nomen"
+  },
+  "schneiden": {
+    "m": "Cáº¯t",
+    "t": ""
+  },
+  "schnell": {
+    "m": "nhanh",
+    "t": "Adj."
+  },
+  "schon": {
+    "m": "Có chứ.",
+    "t": ""
+  },
+  "schön": {
+    "m": "đẹp",
+    "t": "Adj."
+  },
+  "schrank": {
+    "m": "Tủ chè",
+    "t": ""
+  },
+  "Schrank": {
+    "m": "Tủ chè",
+    "t": "Nomen"
+  },
+  "schreiben": {
+    "m": "viết",
+    "t": "Verb"
+  },
+  "schreien": {
+    "m": "(YELLING)",
+    "t": ""
+  },
+  "schuh": {
+    "m": "Giày",
+    "t": ""
+  },
+  "Schuh": {
+    "m": "Giày",
+    "t": "Nomen"
+  },
+  "Schule": {
+    "m": "trường học",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "schüler": {
+    "m": "người nghiên cứu",
+    "t": ""
+  },
+  "Schüler": {
+    "m": "người nghiên cứu",
+    "t": "Nomen"
+  },
+  "schwach": {
+    "m": "Con người. Yếu.",
+    "t": ""
+  },
+  "schwarz": {
+    "m": "Màu:",
+    "t": ""
+  },
+  "Schwarz": {
+    "m": "Màu:",
+    "t": "Nomen"
+  },
+  "schwer": {
+    "m": "nặng",
+    "t": ""
+  },
+  "Schwester": {
+    "m": "chị/em gái",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "schwimmen": {
+    "m": "bơi",
+    "t": ""
+  },
+  "sechs": {
+    "m": "6 (số)",
+    "t": ""
+  },
+  "sechzehn": {
+    "m": "mười sáu",
+    "t": ""
+  },
+  "sechzig": {
+    "m": "Sáu mươi ngàn được không.",
+    "t": ""
+  },
+  "see": {
+    "m": "hồ",
+    "t": ""
+  },
+  "See": {
+    "m": "hồ",
+    "t": "Nomen"
+  },
+  "sehen": {
+    "m": "nhìn, xem",
+    "t": "Verb"
+  },
+  "sehr": {
+    "m": "rất",
+    "t": "Adv."
+  },
+  "sein": {
+    "m": "của anh ấy/nó / là",
+    "t": "Poss./Verb"
+  },
+  "seit": {
+    "m": "Con Bê à?",
+    "t": ""
+  },
+  "seitdem": {
+    "m": "kể từ đó",
+    "t": ""
+  },
+  "sektor": {
+    "m": "sector",
+    "t": ""
+  },
+  "Sektor": {
+    "m": "sector",
+    "t": "Nomen"
+  },
+  "sekunde": {
+    "m": "giây",
+    "t": ""
+  },
+  "Sekunde": {
+    "m": "giây",
+    "t": "Nomen"
+  },
+  "selbst": {
+    "m": "Tự tôi sao?",
+    "t": ""
+  },
+  "selten": {
+    "m": "Reinhard Selten",
+    "t": ""
+  },
+  "seltsam": {
+    "m": "Lạ",
+    "t": ""
+  },
+  "senden": {
+    "m": "gửi",
+    "t": ""
+  },
+  "september": {
+    "m": "Tháng chín",
+    "t": ""
+  },
+  "September": {
+    "m": "Tháng chín",
+    "t": "Nomen"
+  },
+  "setzen": {
+    "m": "đặt, ngồi",
+    "t": "Verb"
+  },
+  "sich": {
+    "m": "chính nó",
+    "t": ""
+  },
+  "sicher": {
+    "m": "\"Nghĩ thêm\" là cân nhắc lại hả?",
+    "t": ""
+  },
+  "sicherheit": {
+    "m": "Bảo mật",
+    "t": ""
+  },
+  "Sicherheit": {
+    "m": "Bảo mật",
+    "t": "Nomen"
+  },
+  "sie": {
+    "m": "cô ấy, họ, Ngài",
+    "t": "Pronomen"
+  },
+  "sieben": {
+    "m": "7 tuổi.",
+    "t": ""
+  },
+  "siebzehn": {
+    "m": "17",
+    "t": ""
+  },
+  "siebzig": {
+    "m": "- Bảy mươi đấy.",
+    "t": ""
+  },
+  "sind": {
+    "m": "là, thì (số nhiều)",
+    "t": "Verb"
+  },
+  "singen": {
+    "m": "hát",
+    "t": ""
+  },
+  "sitzen": {
+    "m": "ngồi",
+    "t": "Verb"
+  },
+  "sofort": {
+    "m": "Ngay bây giờ",
+    "t": ""
+  },
+  "Sohn": {
+    "m": "con trai",
+    "t": "Nomen",
+    "a": "der"
+  },
+  "sollen": {
+    "m": "nên",
+    "t": "Verb"
+  },
+  "sommer": {
+    "m": "Mùa hè",
+    "t": ""
+  },
+  "Sommer": {
+    "m": "Mùa hè",
+    "t": "Nomen"
+  },
+  "sondern": {
+    "m": "- Thế nó là gì?",
+    "t": ""
+  },
+  "sonne": {
+    "m": "Mặt Trời",
+    "t": ""
+  },
+  "Sonne": {
+    "m": "Mặt Trời",
+    "t": "Nomen"
+  },
+  "sonntag": {
+    "m": "Chủ nhật",
+    "t": ""
+  },
+  "Sonntag": {
+    "m": "Chủ nhật",
+    "t": "Nomen"
+  },
+  "sorgen": {
+    "m": "Lo âu",
+    "t": ""
+  },
+  "soße": {
+    "m": "Anh đào.",
+    "t": ""
+  },
+  "Soße": {
+    "m": "Anh đào.",
+    "t": "Nomen"
+  },
+  "spannend": {
+    "m": "Rất rất thú vị.",
+    "t": ""
+  },
+  "sparen": {
+    "m": "lưu",
+    "t": ""
+  },
+  "spät": {
+    "m": "Cũng muộn rồi.",
+    "t": ""
+  },
+  "spiegel": {
+    "m": "Gương",
+    "t": ""
+  },
+  "Spiegel": {
+    "m": "Gương",
+    "t": "Nomen"
+  },
+  "spiel": {
+    "m": "trò chơi",
+    "t": ""
+  },
+  "Spiel": {
+    "m": "trò chơi",
+    "t": "Nomen"
+  },
+  "spielen": {
+    "m": "chơi",
+    "t": "Verb"
+  },
+  "sport": {
+    "m": "Thể thao",
+    "t": ""
+  },
+  "Sport": {
+    "m": "Thể thao",
+    "t": "Nomen"
+  },
+  "Sprache": {
+    "m": "ngôn ngữ",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "sprechen": {
+    "m": "nói",
+    "t": "Verb"
+  },
+  "springen": {
+    "m": "Nhảy thử xem!",
+    "t": ""
+  },
+  "staat": {
+    "m": "quốc gia",
+    "t": ""
+  },
+  "Staat": {
+    "m": "quốc gia",
+    "t": "Nomen"
+  },
+  "Stadt": {
+    "m": "thành phố",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "stark": {
+    "m": "\"Stark\".",
+    "t": ""
+  },
+  "statt": {
+    "m": "Liễu Đô",
+    "t": ""
+  },
+  "stehen": {
+    "m": "đứng",
+    "t": ""
+  },
+  "stelle": {
+    "m": "Chức vụ",
+    "t": ""
+  },
+  "Stelle": {
+    "m": "Chức vụ",
+    "t": "Nomen"
+  },
+  "stellen": {
+    "m": "đặt, để",
+    "t": "Verb"
+  },
+  "stern": {
+    "m": "Kí tự",
+    "t": ""
+  },
+  "Stern": {
+    "m": "Kí tự",
+    "t": "Nomen"
+  },
+  "steuer": {
+    "m": "thuế",
+    "t": ""
+  },
+  "Steuer": {
+    "m": "thuế",
+    "t": "Nomen"
+  },
+  "strand": {
+    "m": "Bãi biển",
+    "t": ""
+  },
+  "Strand": {
+    "m": "Bãi biển",
+    "t": "Nomen"
+  },
+  "straße": {
+    "m": "Đường phố",
+    "t": ""
+  },
+  "Straße": {
+    "m": "Đường phố",
+    "t": "Nomen"
+  },
+  "strategie": {
+    "m": "Chiến lược",
+    "t": ""
+  },
+  "Strategie": {
+    "m": "Chiến lược",
+    "t": "Nomen"
+  },
+  "streiten": {
+    "m": "tranh cãi",
+    "t": ""
+  },
+  "streng": {
+    "m": "nghiêm ngặt",
+    "t": ""
+  },
+  "student": {
+    "m": "người nghiên cứu",
+    "t": ""
+  },
+  "Student": {
+    "m": "người nghiên cứu",
+    "t": "Nomen"
+  },
+  "studieren": {
+    "m": "học đại học",
+    "t": "Verb"
+  },
+  "Stuhl": {
+    "m": "cái ghế",
+    "t": "Nomen",
+    "a": "der"
+  },
+  "stunde": {
+    "m": "giờ",
+    "t": ""
+  },
+  "Stunde": {
+    "m": "giờ",
+    "t": "Nomen"
+  },
+  "suchen": {
+    "m": "tìm kiếm",
+    "t": "Verb"
+  },
+  "supermarkt": {
+    "m": "siêu thị",
+    "t": ""
+  },
+  "Supermarkt": {
+    "m": "siêu thị",
+    "t": "Nomen"
+  },
+  "suppe": {
+    "m": "Súp",
+    "t": ""
+  },
+  "Suppe": {
+    "m": "Súp",
+    "t": "Nomen"
+  },
+  "tablette": {
+    "m": "Máy tính bảng",
+    "t": ""
+  },
+  "Tablette": {
+    "m": "Máy tính bảng",
+    "t": "Nomen"
+  },
+  "Tag": {
+    "m": "ngày",
+    "t": "Nomen",
+    "a": "der"
+  },
+  "tanzen": {
+    "m": "Điệu nhảy cuối cùng của chúng ta.",
+    "t": ""
+  },
+  "tasche": {
+    "m": "- Cái túi.",
+    "t": ""
+  },
+  "Tasche": {
+    "m": "- Cái túi.",
+    "t": "Nomen"
+  },
+  "tauschen": {
+    "m": "hoán đổi",
+    "t": ""
+  },
+  "tausend": {
+    "m": "một nghìn",
+    "t": ""
+  },
+  "technologie": {
+    "m": "Công nghệ",
+    "t": ""
+  },
+  "Technologie": {
+    "m": "Công nghệ",
+    "t": "Nomen"
+  },
+  "Tee": {
+    "m": "trà",
+    "t": "Nomen",
+    "a": "der"
+  },
+  "teilen": {
+    "m": "Chia sẻ",
+    "t": ""
+  },
+  "telefon": {
+    "m": "Điện thoại",
+    "t": ""
+  },
+  "Telefon": {
+    "m": "Điện thoại",
+    "t": "Nomen"
+  },
+  "termin": {
+    "m": "Cuộc họp",
+    "t": ""
+  },
+  "Termin": {
+    "m": "Cuộc họp",
+    "t": "Nomen"
+  },
+  "teuer": {
+    "m": "đắt",
+    "t": "Adj."
+  },
+  "text": {
+    "m": "Bản văn",
+    "t": ""
+  },
+  "Text": {
+    "m": "Bản văn",
+    "t": "Nomen"
+  },
+  "theater": {
+    "m": "nhà hát",
+    "t": ""
+  },
+  "Theater": {
+    "m": "nhà hát",
+    "t": "Nomen"
+  },
+  "tief": {
+    "m": "Sâu",
+    "t": ""
+  },
+  "tier": {
+    "m": "Động vật",
+    "t": ""
+  },
+  "Tier": {
+    "m": "Động vật",
+    "t": "Nomen"
+  },
+  "Tisch": {
+    "m": "cái bàn",
+    "t": "Nomen",
+    "a": "der"
+  },
+  "Tochter": {
+    "m": "con gái",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "tomate": {
+    "m": "cà chua",
+    "t": ""
+  },
+  "Tomate": {
+    "m": "cà chua",
+    "t": "Nomen"
+  },
+  "tradition": {
+    "m": "Phong tục",
+    "t": ""
+  },
+  "Tradition": {
+    "m": "Phong tục",
+    "t": "Nomen"
+  },
+  "tragen": {
+    "m": "mang vác, mặc",
+    "t": "Verb"
+  },
+  "trauer": {
+    "m": "U sầu?",
+    "t": ""
+  },
+  "Trauer": {
+    "m": "U sầu?",
+    "t": "Nomen"
+  },
+  "träumen": {
+    "m": "Giấc mơ",
+    "t": ""
+  },
+  "traurig": {
+    "m": "Buồn.",
+    "t": ""
+  },
+  "treffen": {
+    "m": "gặp",
+    "t": "Verb"
+  },
+  "trennen": {
+    "m": "Hủy liên kết",
+    "t": ""
+  },
+  "treppe": {
+    "m": "Cầu thang",
+    "t": ""
+  },
+  "Treppe": {
+    "m": "Cầu thang",
+    "t": "Nomen"
+  },
+  "trinken": {
+    "m": "uống",
+    "t": "Verb"
+  },
+  "Trinken": {
+    "m": "đồ uống / uống",
+    "t": "Nomen/Verb",
+    "a": "das"
+  },
+  "trocken": {
+    "m": "-Cạn hết rồi sao?",
+    "t": ""
+  },
+  "trotz": {
+    "m": "mặc dù",
+    "t": ""
+  },
+  "trotzdem": {
+    "m": "- Dù sao thì ông ta....",
+    "t": ""
+  },
+  "Tschüss": {
+    "m": "Tạm biệt",
+    "t": "Interj."
+  },
+  "tun": {
+    "m": "làm",
+    "t": "Verb"
+  },
+  "Tür": {
+    "m": "cửa ra vào",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "typisch": {
+    "m": "Biết ngay.",
+    "t": ""
+  },
+  "über": {
+    "m": "về, trên",
+    "t": "Präposition"
+  },
+  "überraschen": {
+    "m": "ngạc nhiên",
+    "t": ""
+  },
+  "überschrift": {
+    "m": "Headline",
+    "t": ""
+  },
+  "Überschrift": {
+    "m": "Headline",
+    "t": "Nomen"
+  },
+  "übersetzen": {
+    "m": "Dá»ch",
+    "t": ""
+  },
+  "üblich": {
+    "m": "chung",
+    "t": ""
+  },
+  "Uhr": {
+    "m": "đồng hồ, giờ",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "um": {
+    "m": "quanh, lúc (giờ)",
+    "t": "Präposition"
+  },
+  "umfangreich": {
+    "m": "rộng",
+    "t": ""
+  },
+  "umsatz": {
+    "m": "Bán hàng",
+    "t": ""
+  },
+  "Umsatz": {
+    "m": "Bán hàng",
+    "t": "Nomen"
+  },
+  "umsonst": {
+    "m": "Quậy? Miễn phí.",
+    "t": ""
+  },
+  "umwelt": {
+    "m": "Môi trường",
+    "t": ""
+  },
+  "Umwelt": {
+    "m": "Môi trường",
+    "t": "Nomen"
+  },
+  "und": {
+    "m": "và",
+    "t": "Konjunktion"
+  },
+  "ungefähr": {
+    "m": "Cỡ đó.",
+    "t": ""
+  },
+  "universität": {
+    "m": "Đại học",
+    "t": ""
+  },
+  "Universität": {
+    "m": "Đại học",
+    "t": "Nomen"
+  },
+  "unmöglich": {
+    "m": "thật là không thể.",
+    "t": ""
+  },
+  "uns": {
+    "m": "chúng tôi (Akk./Dat.)",
+    "t": "Pronomen"
+  },
+  "unser": {
+    "m": "của chúng tôi",
+    "t": "Poss."
+  },
+  "unten": {
+    "m": "DÆ°á»i",
+    "t": ""
+  },
+  "unter": {
+    "m": "dưới",
+    "t": "Präposition"
+  },
+  "unternehmen": {
+    "m": "Kinh doanh",
+    "t": ""
+  },
+  "Unternehmen": {
+    "m": "Kinh doanh",
+    "t": "Nomen"
+  },
+  "unterschied": {
+    "m": "Chênh lệch",
+    "t": ""
+  },
+  "Unterschied": {
+    "m": "Chênh lệch",
+    "t": "Nomen"
+  },
+  "unterstützen": {
+    "m": "hỗ trợ",
+    "t": ""
+  },
+  "untersuchung": {
+    "m": "Công việc gì?",
+    "t": ""
+  },
+  "Untersuchung": {
+    "m": "Công việc gì?",
+    "t": "Nomen"
+  },
+  "unwichtig": {
+    "m": "Không quan trọng",
+    "t": ""
+  },
+  "ursache": {
+    "m": "Hiệu ứng vật lý",
+    "t": ""
+  },
+  "Ursache": {
+    "m": "Hiệu ứng vật lý",
+    "t": "Nomen"
+  },
+  "Vater": {
+    "m": "bố",
+    "t": "Nomen",
+    "a": "der"
+  },
+  "verabschieden": {
+    "m": "nói lời tạm biệt",
+    "t": ""
+  },
+  "veränderung": {
+    "m": "Thay đổi! Chúng muốn thay đổi!",
+    "t": ""
+  },
+  "Veränderung": {
+    "m": "Thay đổi! Chúng muốn thay đổi!",
+    "t": "Nomen"
+  },
+  "verantwortung": {
+    "m": "Trách nhiệm?",
+    "t": ""
+  },
+  "Verantwortung": {
+    "m": "Trách nhiệm?",
+    "t": "Nomen"
+  },
+  "verbessern": {
+    "m": "& Tăng cường",
+    "t": ""
+  },
+  "verbieten": {
+    "m": "- Không cho phép?",
+    "t": ""
+  },
+  "verbinden": {
+    "m": "kết nối",
+    "t": "Verb"
+  },
+  "verbindung": {
+    "m": "Kết nối",
+    "t": ""
+  },
+  "Verbindung": {
+    "m": "Kết nối",
+    "t": "Nomen"
+  },
+  "verbreiten": {
+    "m": "phổ biến",
+    "t": ""
+  },
+  "verdienen": {
+    "m": "kiếm được",
+    "t": ""
+  },
+  "vereinbarung": {
+    "m": "Thỏa thuận",
+    "t": ""
+  },
+  "Vereinbarung": {
+    "m": "Thỏa thuận",
+    "t": "Nomen"
+  },
+  "verfahren": {
+    "m": "thủ tục",
+    "t": ""
+  },
+  "Verfahren": {
+    "m": "thủ tục",
+    "t": "Nomen"
+  },
+  "verfügbar": {
+    "m": "& Sẵn sàng",
+    "t": ""
+  },
+  "vergehen": {
+    "m": "trôi qua",
+    "t": "Verb"
+  },
+  "vergessen": {
+    "m": "- Anh quên mất.",
+    "t": ""
+  },
+  "vergleichen": {
+    "m": "so sánh",
+    "t": "Verb"
+  },
+  "verhältnis": {
+    "m": "Confidenţial",
+    "t": ""
+  },
+  "Verhältnis": {
+    "m": "Confidenţial",
+    "t": "Nomen"
+  },
+  "verhandlung": {
+    "m": "Đàm phán",
+    "t": ""
+  },
+  "Verhandlung": {
+    "m": "Đàm phán",
+    "t": "Nomen"
+  },
+  "verkaufen": {
+    "m": "Bán tôi à?",
+    "t": ""
+  },
+  "verkehr": {
+    "m": "Vận tải",
+    "t": ""
+  },
+  "Verkehr": {
+    "m": "Vận tải",
+    "t": "Nomen"
+  },
+  "verlieren": {
+    "m": "đánh mất",
+    "t": "Verb"
+  },
+  "verlust": {
+    "m": "Mất mát.",
+    "t": ""
+  },
+  "Verlust": {
+    "m": "Mất mát.",
+    "t": "Nomen"
+  },
+  "veröffentlichen": {
+    "m": "xuất bản",
+    "t": ""
+  },
+  "verpflichten": {
+    "m": "cam kết",
+    "t": ""
+  },
+  "verpflichtung": {
+    "m": "- Hành xác.",
+    "t": ""
+  },
+  "Verpflichtung": {
+    "m": "- Hành xác.",
+    "t": "Nomen"
+  },
+  "verschieden": {
+    "m": "khác nhau",
+    "t": ""
+  },
+  "verschlechtern": {
+    "m": "xấu đi",
+    "t": ""
+  },
+  "versöhnen": {
+    "m": "hòa giải",
+    "t": ""
+  },
+  "verstehen": {
+    "m": "hiểu",
+    "t": "Verb"
+  },
+  "versuchen": {
+    "m": "thử, cố gắng",
+    "t": "Verb"
+  },
+  "vertrag": {
+    "m": "hợp đồng",
+    "t": ""
+  },
+  "Vertrag": {
+    "m": "hợp đồng",
+    "t": "Nomen"
+  },
+  "vertreten": {
+    "m": "đại diện",
+    "t": ""
+  },
+  "verwaltung": {
+    "m": "Quản trị",
+    "t": ""
+  },
+  "Verwaltung": {
+    "m": "Quản trị",
+    "t": "Nomen"
+  },
+  "verwenden": {
+    "m": "áp dụng",
+    "t": ""
+  },
+  "verzeihung": {
+    "m": "- Jim, bố đây.",
+    "t": ""
+  },
+  "Verzeihung": {
+    "m": "- Jim, bố đây.",
+    "t": "Nomen"
+  },
+  "verzichten": {
+    "m": "từ bỏ",
+    "t": ""
+  },
+  "vì": {
+    "m": "vì",
+    "t": "Konjunktion"
+  },
+  "viel": {
+    "m": "Hmmm, rất nhiều.",
+    "t": ""
+  },
+  "viele": {
+    "m": "nhiều",
+    "t": "Adj."
+  },
+  "vielleicht": {
+    "m": "có lẽ",
+    "t": "Adv."
+  },
+  "vier": {
+    "m": "4...",
+    "t": ""
+  },
+  "viertel": {
+    "m": "Quý",
+    "t": ""
+  },
+  "Viertel": {
+    "m": "Quý",
+    "t": "Nomen"
+  },
+  "vierzehn": {
+    "m": "14",
+    "t": ""
+  },
+  "vierzig": {
+    "m": "40",
+    "t": ""
+  },
+  "vogel": {
+    "m": "chim",
+    "t": ""
+  },
+  "Vogel": {
+    "m": "chim",
+    "t": "Nomen"
+  },
+  "với": {
+    "m": "với",
+    "t": "Präp."
+  },
+  "voll": {
+    "m": "Đủ cả",
+    "t": ""
+  },
+  "von": {
+    "m": "từ, của",
+    "t": "Präposition"
+  },
+  "vor": {
+    "m": "trước",
+    "t": "Präposition"
+  },
+  "voraussetzen": {
+    "m": "giả định trước",
+    "t": ""
+  },
+  "voraussetzung": {
+    "m": "Điều kiện tiên quyết",
+    "t": ""
+  },
+  "Voraussetzung": {
+    "m": "Điều kiện tiên quyết",
+    "t": "Nomen"
+  },
+  "vorbereiten": {
+    "m": "Chuẩn bị.",
+    "t": ""
+  },
+  "vorn": {
+    "m": "trước",
+    "t": ""
+  },
+  "vorschlagen": {
+    "m": "đề xuất",
+    "t": ""
+  },
+  "vorschrift": {
+    "m": "Quy định hả?",
+    "t": ""
+  },
+  "Vorschrift": {
+    "m": "Quy định hả?",
+    "t": "Nomen"
+  },
+  "vorsichtig": {
+    "m": "- Bình tĩnh, hãm phanh đê.",
+    "t": ""
+  },
+  "vorstellen": {
+    "m": "giới thiệu, tưởng tượng",
+    "t": "Verb"
+  },
+  "vorteil": {
+    "m": "Cơ hội?",
+    "t": ""
+  },
+  "Vorteil": {
+    "m": "Cơ hội?",
+    "t": "Nomen"
+  },
+  "vortrag": {
+    "m": "Bài giảng",
+    "t": ""
+  },
+  "Vortrag": {
+    "m": "Bài giảng",
+    "t": "Nomen"
+  },
+  "wach": {
+    "m": "thức dậy",
+    "t": ""
+  },
+  "wachstum": {
+    "m": "Tăng trưởng",
+    "t": ""
+  },
+  "Wachstum": {
+    "m": "Tăng trưởng",
+    "t": "Nomen"
+  },
+  "wählen": {
+    "m": "lựa chọn",
+    "t": ""
+  },
+  "wahr": {
+    "m": "đúng",
+    "t": ""
+  },
+  "während": {
+    "m": "Mới đây thôi.",
+    "t": ""
+  },
+  "wahrscheinlich": {
+    "m": "- Chắc là vậy.",
+    "t": ""
+  },
+  "wald": {
+    "m": "Gỗ",
+    "t": ""
+  },
+  "Wald": {
+    "m": "Gỗ",
+    "t": "Nomen"
+  },
+  "wand": {
+    "m": "Tưởng",
+    "t": ""
+  },
+  "Wand": {
+    "m": "Tưởng",
+    "t": "Nomen"
+  },
+  "wann": {
+    "m": "khi nào",
+    "t": "Adv."
+  },
+  "warm": {
+    "m": "ấm",
+    "t": "Adj."
+  },
+  "warten": {
+    "m": "đợi",
+    "t": "Verb"
+  },
+  "warum": {
+    "m": "tại sao",
+    "t": "Adv."
+  },
+  "was": {
+    "m": "cái gì",
+    "t": "Pronomen"
+  },
+  "waschen": {
+    "m": "Chớp",
+    "t": ""
+  },
+  "Wasser": {
+    "m": "nước",
+    "t": "Nomen",
+    "a": "das"
+  },
+  "weg": {
+    "m": "đường giao thông",
+    "t": ""
+  },
+  "Weg": {
+    "m": "đường giao thông",
+    "t": "Nomen"
+  },
+  "wegen": {
+    "m": "do",
+    "t": ""
+  },
+  "weich": {
+    "m": "Mượt",
+    "t": ""
+  },
+  "weil": {
+    "m": "vì",
+    "t": "Konjunktion"
+  },
+  "wein": {
+    "m": "rượu vang",
+    "t": ""
+  },
+  "Wein": {
+    "m": "rượu vang",
+    "t": "Nomen"
+  },
+  "weinen": {
+    "m": "Khóc lóc.",
+    "t": ""
+  },
+  "weiß": {
+    "m": "Trắng",
+    "t": ""
+  },
+  "Weiß": {
+    "m": "Trắng",
+    "t": "Nomen"
+  },
+  "weit": {
+    "m": "rộng",
+    "t": ""
+  },
+  "weitermachen": {
+    "m": "Bình thường sao giờ cứ vậy đi.",
+    "t": ""
+  },
+  "welche": {
+    "m": "- Cây cầu nào?",
+    "t": ""
+  },
+  "welcher": {
+    "m": "Chiếc nào?",
+    "t": ""
+  },
+  "wenig": {
+    "m": "ít",
+    "t": "Adj."
+  },
+  "wenn": {
+    "m": "nếu, khi",
+    "t": "Konjunktion"
+  },
+  "wer": {
+    "m": "ai",
+    "t": "Pronomen"
+  },
+  "werden": {
+    "m": "cổ phần.",
+    "t": ""
+  },
+  "werfen": {
+    "m": "Thảy xuống!",
+    "t": ""
+  },
+  "wesentlich": {
+    "m": "Tích cực hơn?",
+    "t": ""
+  },
+  "wessen": {
+    "m": "- Dấu tay đó của ai?",
+    "t": ""
+  },
+  "wettbewerb": {
+    "m": "Diễu hành sao?",
+    "t": ""
+  },
+  "Wettbewerb": {
+    "m": "Diễu hành sao?",
+    "t": "Nomen"
+  },
+  "wetter": {
+    "m": "thời tiết",
+    "t": ""
+  },
+  "Wetter": {
+    "m": "thời tiết",
+    "t": "Nomen"
+  },
+  "wichtig": {
+    "m": "Con nghiêm túc đấy.",
+    "t": ""
+  },
+  "wie": {
+    "m": "thế nào",
+    "t": "Adv."
+  },
+  "wieder": {
+    "m": "Lần nữa.",
+    "t": ""
+  },
+  "wiederholen": {
+    "m": "lặp lại",
+    "t": ""
+  },
+  "wind": {
+    "m": "Gió",
+    "t": ""
+  },
+  "Wind": {
+    "m": "Gió",
+    "t": "Nomen"
+  },
+  "winter": {
+    "m": "Mùa đông",
+    "t": ""
+  },
+  "Winter": {
+    "m": "Mùa đông",
+    "t": "Nomen"
+  },
+  "wir": {
+    "m": "chúng tôi",
+    "t": "Pronomen"
+  },
+  "wirklich": {
+    "m": "- Chúng tôi thực sự xin lỗi.",
+    "t": ""
+  },
+  "wirkung": {
+    "m": "Hiệu ứng",
+    "t": ""
+  },
+  "Wirkung": {
+    "m": "Hiệu ứng",
+    "t": "Nomen"
+  },
+  "wirtschaft": {
+    "m": "kinh tế",
+    "t": ""
+  },
+  "Wirtschaft": {
+    "m": "kinh tế",
+    "t": "Nomen"
+  },
+  "wissen": {
+    "m": "biết",
+    "t": "Verb"
+  },
+  "wissenschaft": {
+    "m": "khoa học",
+    "t": ""
+  },
+  "Wissenschaft": {
+    "m": "khoa học",
+    "t": "Nomen"
+  },
+  "wo": {
+    "m": "ở đâu",
+    "t": "Adv."
+  },
+  "Woche": {
+    "m": "tuần",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "woher": {
+    "m": "- Ai bắn?",
+    "t": ""
+  },
+  "wohin": {
+    "m": "- Anh muốn đi đâu nào?",
+    "t": ""
+  },
+  "wohnen": {
+    "m": "cư trú",
+    "t": "Verb"
+  },
+  "wohnung": {
+    "m": "Chung cư",
+    "t": ""
+  },
+  "Wohnung": {
+    "m": "Chung cư",
+    "t": "Nomen"
+  },
+  "wohnzimmer": {
+    "m": "Phòng khách",
+    "t": ""
+  },
+  "Wohnzimmer": {
+    "m": "Phòng khách",
+    "t": "Nomen"
+  },
+  "wolke": {
+    "m": "Mây",
+    "t": ""
+  },
+  "Wolke": {
+    "m": "Mây",
+    "t": "Nomen"
+  },
+  "wollen": {
+    "m": "muốn",
+    "t": "Verb"
+  },
+  "Wort": {
+    "m": "từ",
+    "t": "Nomen",
+    "a": "das"
+  },
+  "wünschen": {
+    "m": "mong muốn",
+    "t": ""
+  },
+  "wut": {
+    "m": "Hắn giết phụ nữ.",
+    "t": ""
+  },
+  "Wut": {
+    "m": "Hắn giết phụ nữ.",
+    "t": "Nomen"
+  },
+  "zahl": {
+    "m": "Số",
+    "t": ""
+  },
+  "Zahl": {
+    "m": "Số",
+    "t": "Nomen"
+  },
+  "zahlreich": {
+    "m": "nhiều",
+    "t": ""
+  },
+  "zehn": {
+    "m": "mười",
+    "t": ""
+  },
+  "zeigen": {
+    "m": "chỉ, cho xem",
+    "t": "Verb"
+  },
+  "Zeit": {
+    "m": "thời gian",
+    "t": "Nomen",
+    "a": "die"
+  },
+  "zeitung": {
+    "m": "Báo",
+    "t": ""
+  },
+  "Zeitung": {
+    "m": "Báo",
+    "t": "Nomen"
+  },
+  "zerstören": {
+    "m": "phá hủy",
+    "t": ""
+  },
+  "zeugnis": {
+    "m": "Chứng chỉ",
+    "t": ""
+  },
+  "Zeugnis": {
+    "m": "Chứng chỉ",
+    "t": "Nomen"
+  },
+  "ziehen": {
+    "m": "kéo",
+    "t": "Verb"
+  },
+  "ziel": {
+    "m": "Mô tả",
+    "t": ""
+  },
+  "Ziel": {
+    "m": "Mô tả",
+    "t": "Nomen"
+  },
+  "ziemlich": {
+    "m": "Trông kinh d?",
+    "t": ""
+  },
+  "Zimmer": {
+    "m": "căn phòng",
+    "t": "Nomen",
+    "a": "das"
+  },
+  "zu": {
+    "m": "đến, quá",
+    "t": "Präp./Adv."
+  },
+  "zuerst": {
+    "m": "Ban đầu là vậy.",
+    "t": ""
+  },
+  "zufrieden": {
+    "m": "hài lòng",
+    "t": ""
+  },
+  "zug": {
+    "m": "Di chuyển",
+    "t": ""
+  },
+  "Zug": {
+    "m": "Di chuyển",
+    "t": "Nomen"
+  },
+  "zum glück": {
+    "m": "Đó là sự may mắn của tôi.",
+    "t": ""
+  },
+  "zusammen": {
+    "m": "Cùng nhau...",
+    "t": ""
+  },
+  "zusammenfassen": {
+    "m": "tóm tắt",
+    "t": ""
+  },
+  "zusammenhang": {
+    "m": "Bối cảnh",
+    "t": ""
+  },
+  "Zusammenhang": {
+    "m": "Bối cảnh",
+    "t": "Nomen"
+  },
+  "zusätzlich": {
+    "m": "Rất cấp cao",
+    "t": ""
+  },
+  "zuständig": {
+    "m": "chịu trách nhiệm",
+    "t": ""
+  },
+  "zwanzig": {
+    "m": "20.",
+    "t": ""
+  },
+  "zwei": {
+    "m": "hai",
+    "t": ""
+  },
+  "zwiebel": {
+    "m": "Hành",
+    "t": ""
+  },
+  "Zwiebel": {
+    "m": "Hành",
+    "t": "Nomen"
+  },
+  "zwingen": {
+    "m": "lực",
+    "t": ""
+  },
+  "zwischen": {
+    "m": "giữa",
+    "t": "Präposition"
+  },
+  "zwölf": {
+    "m": "12",
+    "t": ""
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "com.deutschmeister.tts_host",
+  "description": "DeutschMeister Native Edge TTS Provider",
+  "path": "tts_host.py",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://EXTENSION_ID_HERE/"
+  ]
+}

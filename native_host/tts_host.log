@@ -1,0 +1,128 @@
+2026-07-06 22:45:02,163 - DEBUG - Using proactor: IocpProactor
+2026-07-06 22:45:02,173 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 22:45:02,174 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=162
+2026-07-06 22:45:23,308 - DEBUG - Using proactor: IocpProactor
+2026-07-06 22:45:23,319 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 22:45:23,319 - INFO - Synthesizing: lang=vi, voice=vi-VN-HoaiMyNeural, rate=-15%, text_len=173
+2026-07-06 22:53:03,304 - DEBUG - Using proactor: IocpProactor
+2026-07-06 22:53:03,313 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 22:53:03,325 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=162
+2026-07-06 22:53:21,759 - DEBUG - Using proactor: IocpProactor
+2026-07-06 22:53:21,765 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 22:53:21,765 - INFO - Synthesizing: lang=vi, voice=vi-VN-HoaiMyNeural, rate=-15%, text_len=173
+2026-07-06 22:57:25,429 - DEBUG - Using proactor: IocpProactor
+2026-07-06 22:57:25,440 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 22:57:25,440 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=162
+2026-07-06 22:57:27,111 - INFO - Synthesized successfully: 94176 bytes
+2026-07-06 22:57:43,600 - DEBUG - Using proactor: IocpProactor
+2026-07-06 22:57:43,610 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 22:57:43,610 - INFO - Synthesizing: lang=vi, voice=vi-VN-HoaiMyNeural, rate=-15%, text_len=173
+2026-07-06 22:57:45,091 - INFO - Synthesized successfully: 93600 bytes
+2026-07-06 23:00:27,530 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:00:27,530 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:00:27,540 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=184
+2026-07-06 23:00:30,851 - INFO - Synthesized successfully: 104256 bytes
+2026-07-06 23:01:14,820 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:01:14,826 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:01:14,826 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=158
+2026-07-06 23:01:16,928 - INFO - Synthesized successfully: 88560 bytes
+2026-07-06 23:01:54,600 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:01:54,605 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:01:54,605 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=195
+2026-07-06 23:01:57,016 - INFO - Synthesized successfully: 108576 bytes
+2026-07-06 23:10:04,901 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:10:04,911 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:10:04,911 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=184
+2026-07-06 23:10:08,281 - INFO - Synthesized successfully: 104256 bytes
+2026-07-06 23:11:01,801 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:11:01,801 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:11:01,801 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=185
+2026-07-06 23:11:04,611 - INFO - Synthesized successfully: 101088 bytes
+2026-07-06 23:11:57,301 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:11:57,305 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:11:57,305 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=196
+2026-07-06 23:11:59,332 - INFO - Synthesized successfully: 101952 bytes
+2026-07-06 23:13:02,331 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:13:02,341 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:13:02,341 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=203
+2026-07-06 23:13:04,548 - INFO - Synthesized successfully: 104976 bytes
+2026-07-06 23:14:50,345 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:14:50,351 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:14:50,351 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=72
+2026-07-06 23:14:52,047 - INFO - Synthesized successfully: 43344 bytes
+2026-07-06 23:15:00,545 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:15:00,545 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:15:00,545 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=43
+2026-07-06 23:15:02,318 - INFO - Synthesized successfully: 28224 bytes
+2026-07-06 23:15:07,881 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:15:07,894 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:15:07,896 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=31
+2026-07-06 23:15:09,514 - INFO - Synthesized successfully: 19296 bytes
+2026-07-06 23:15:13,711 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:15:13,722 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:15:13,723 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=11
+2026-07-06 23:15:15,253 - INFO - Synthesized successfully: 14544 bytes
+2026-07-06 23:15:18,566 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:15:18,572 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:15:18,572 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=60
+2026-07-06 23:15:20,346 - INFO - Synthesized successfully: 32976 bytes
+2026-07-06 23:15:26,992 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:15:26,995 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:15:26,995 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=53
+2026-07-06 23:15:28,591 - INFO - Synthesized successfully: 29088 bytes
+2026-07-06 23:15:34,352 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:15:34,352 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:15:34,352 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=43
+2026-07-06 23:15:36,052 - INFO - Synthesized successfully: 23904 bytes
+2026-07-06 23:15:41,071 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:15:41,085 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:15:41,086 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=27
+2026-07-06 23:15:43,399 - INFO - Synthesized successfully: 19728 bytes
+2026-07-06 23:15:47,783 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:15:47,791 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:15:47,791 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=44
+2026-07-06 23:15:49,857 - INFO - Synthesized successfully: 25488 bytes
+2026-07-06 23:15:55,031 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:15:55,031 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:15:55,031 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=45
+2026-07-06 23:15:57,005 - INFO - Synthesized successfully: 26064 bytes
+2026-07-06 23:16:02,611 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:16:02,611 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:16:02,611 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=35
+2026-07-06 23:16:04,491 - INFO - Synthesized successfully: 20880 bytes
+2026-07-06 23:16:09,221 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:16:09,227 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:16:09,227 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=54
+2026-07-06 23:16:11,201 - INFO - Synthesized successfully: 35712 bytes
+2026-07-06 23:16:18,463 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:16:18,469 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:16:18,470 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=43
+2026-07-06 23:16:20,595 - INFO - Synthesized successfully: 28224 bytes
+2026-07-06 23:16:26,658 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:16:26,663 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:16:26,666 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=31
+2026-07-06 23:16:28,821 - INFO - Synthesized successfully: 19296 bytes
+2026-07-06 23:16:32,845 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:16:32,851 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:16:32,851 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=11
+2026-07-06 23:16:34,284 - INFO - Synthesized successfully: 14544 bytes
+2026-07-06 23:16:37,776 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:16:37,785 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:16:37,786 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=60
+2026-07-06 23:16:40,003 - INFO - Synthesized successfully: 32976 bytes
+2026-07-06 23:16:46,582 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:16:46,582 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:16:46,582 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-15%, text_len=53
+2026-07-06 23:16:48,155 - INFO - Synthesized successfully: 29088 bytes
+2026-07-06 23:19:44,345 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:19:44,345 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:19:44,352 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-23%, text_len=10
+2026-07-06 23:19:46,119 - INFO - Synthesized successfully: 13392 bytes
+2026-07-06 23:19:59,973 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:19:59,976 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:19:59,976 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-23%, text_len=10
+2026-07-06 23:20:01,370 - INFO - Synthesized successfully: 13392 bytes
+2026-07-06 23:20:16,162 - DEBUG - Using proactor: IocpProactor
+2026-07-06 23:20:16,168 - INFO - DeutschMeister TTS Native Host started
+2026-07-06 23:20:16,168 - INFO - Synthesizing: lang=de, voice=de-DE-KatjaNeural, rate=-23%, text_len=11
+2026-07-06 23:20:17,950 - INFO - Synthesized successfully: 13536 bytes

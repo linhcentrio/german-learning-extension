@@ -1,0 +1,350 @@
+{
+    "version": "6.1",
+    "description": "Bảng Ánh Xạ Âm Tối Ưu v6.1 — German Phonetic Framework",
+    "consonants": {
+        "ch_back": {
+            "pattern": "ch",
+            "after": [
+                "a",
+                "o",
+                "u",
+                "au"
+            ],
+            "phonetic": "kh",
+            "guide": "Khàn ở cuống họng",
+            "examples": {
+                "Buch": "Bu-kh",
+                "ach": "ă-kh",
+                "Kuchen": "Ku-khần",
+                "auch": "ao-kh"
+            }
+        },
+        "ch_front": {
+            "pattern": "ch",
+            "after": [
+                "i",
+                "e",
+                "ä",
+                "ö",
+                "ü",
+                "ei",
+                "eu",
+                "äu",
+                "n",
+                "l",
+                "r"
+            ],
+            "phonetic": "híkh",
+            "guide": "Hít nhẹ như mèo kêu",
+            "examples": {
+                "ich": "íkh",
+                "nicht": "níkht",
+                "Milch": "Mílkh",
+                "Mädchen": "Mệt-khần"
+            }
+        },
+        "sch": {
+            "pattern": "sch",
+            "phonetic": "sy",
+            "guide": "Âm 'sy' cong lưỡi",
+            "examples": {
+                "Schule": "Su-ly",
+                "schön": "Sy-ơn",
+                "Fisch": "Phísy"
+            }
+        },
+        "j": {
+            "pattern": "j",
+            "phonetic": "gi",
+            "guide": "Như 'gi' giọng Bắc",
+            "examples": {
+                "ja": "Gi-a",
+                "jetzt": "Giết-xt"
+            }
+        },
+        "z_initial": {
+            "pattern": "z",
+            "phonetic": "ts",
+            "guide": "Âm ghép nhanh ts",
+            "examples": {
+                "Zeit": "Tsai-t",
+                "Zimmer": "Tsím-mờ",
+                "Zucker": "Tsúk-kờ"
+            }
+        },
+        "s_initial": {
+            "pattern": "s",
+            "position": "initial_before_vowel",
+            "phonetic": "x",
+            "guide": "Âm xì nhẹ",
+            "examples": {
+                "sagen": "Xa-gần",
+                "Sonne": "Xon-nờ",
+                "sehen": "Xê-hần"
+            }
+        },
+        "ss": {
+            "pattern": "ss",
+            "phonetic": "x",
+            "guide": "Như 's' không rung thanh",
+            "examples": {
+                "essen": "Ét-xần",
+                "Wasser": "Vá-xờ"
+            }
+        },
+        "eszett": {
+            "pattern": "ß",
+            "phonetic": "x",
+            "guide": "Như 's' không rung thanh",
+            "examples": {
+                "Fuß": "Phu-x",
+                "Straße": "Xtra-xờ",
+                "groß": "Grổ-x"
+            }
+        },
+        "v": {
+            "pattern": "v",
+            "phonetic": "f",
+            "guide": "Luôn như 'f'",
+            "examples": {
+                "vier": "Fì-ờ",
+                "Vater": "Pha-tờ",
+                "viel": "Phỉl"
+            }
+        },
+        "w": {
+            "pattern": "w",
+            "phonetic": "v",
+            "guide": "Luôn như 'v'",
+            "examples": {
+                "was": "Văs",
+                "Wasser": "Vá-xờ",
+                "Welt": "Velt"
+            }
+        },
+        "ng": {
+            "pattern": "ng",
+            "phonetic": "ng",
+            "guide": "Như tiếng Việt",
+            "examples": {
+                "singen": "Xíng-ần",
+                "lang": "Lang"
+            }
+        },
+        "sp_initial": {
+            "pattern": "sp",
+            "position": "initial",
+            "phonetic": "xp",
+            "guide": "Âm xì + p",
+            "examples": {
+                "sprechen": "Xp-rê-khần",
+                "Spaß": "Xpa-x",
+                "spielen": "Xpỉ-lần"
+            }
+        },
+        "st_initial": {
+            "pattern": "st",
+            "position": "initial",
+            "phonetic": "xt",
+            "guide": "Âm xì + t",
+            "examples": {
+                "Stadt": "Xt-át",
+                "Straße": "Xtra-xờ",
+                "stehen": "Xtê-hần"
+            }
+        },
+        "pf": {
+            "pattern": "pf",
+            "phonetic": "p-f",
+            "guide": "Bật hơi 'p' chuyển 'f'",
+            "examples": {
+                "Apfel": "Ấp-phồl",
+                "Pferd": "P-fê-ờt"
+            }
+        },
+        "ts_tz": {
+            "pattern": [
+                "ts",
+                "tz"
+            ],
+            "phonetic": "ts",
+            "guide": "Âm ghép nhanh",
+            "examples": {
+                "Katze": "Ka-tsờ",
+                "Platz": "Plats"
+            }
+        },
+        "tsch": {
+            "pattern": "tsch",
+            "phonetic": "ch",
+            "guide": "Như 'ch' tiếng Việt",
+            "examples": {
+                "Deutsch": "Đoi-ch",
+                "tschüss": "Chuy-x"
+            }
+        }
+    },
+    "r_positions": {
+        "initial": {
+            "position": "initial",
+            "phonetic": "r",
+            "guide": "Rung lưỡi rõ ràng",
+            "examples": {
+                "rot": "Rốt",
+                "Reis": "Rai-x"
+            }
+        },
+        "medial": {
+            "position": "medial",
+            "phonetic": "r",
+            "guide": "Rung nhẹ",
+            "examples": {
+                "sprechen": "Xp-rê-khần",
+                "Bruder": "Bru-đờ"
+            }
+        },
+        "final": {
+            "position": "final",
+            "phonetic": "ờ",
+            "guide": "Thả lỏng",
+            "examples": {
+                "hier": "Hì-ờ",
+                "Tür": "Tuy-ờ"
+            }
+        },
+        "er_suffix": {
+            "position": "er_suffix",
+            "phonetic": "ờ",
+            "guide": "Hoàn toàn thả lỏng",
+            "examples": {
+                "Lehrer": "Lê-ờ",
+                "Wasser": "Vá-xờ",
+                "Mutter": "Mút-tờ"
+            }
+        }
+    },
+    "vowels": {
+        "ü": {
+            "phonetic": "uy",
+            "guide": "Nói 'i' + chu môi tròn",
+            "examples": {
+                "für": "Phuy-ờ",
+                "Tür": "Tuy-ờ",
+                "grün": "Gruyn"
+            }
+        },
+        "ö": {
+            "phonetic": "ơ",
+            "guide": "Nói 'ơ' + chu môi tròn",
+            "examples": {
+                "schön": "Sy-ơn",
+                "möchte": "Mơ-kh-tờ"
+            }
+        },
+        "ä": {
+            "phonetic": "ẹ",
+            "guide": "Như 'ê' ngắn",
+            "examples": {
+                "Käse": "Kệ-xờ",
+                "Mädchen": "Mệt-khần"
+            }
+        }
+    },
+    "diphthongs": {
+        "ei_ai": {
+            "pattern": [
+                "ei",
+                "ai",
+                "ey",
+                "ay"
+            ],
+            "phonetic": "ai",
+            "examples": {
+                "mein": "Mai-n",
+                "nein": "Nai-n",
+                "Kaiser": "Kai-xờ"
+            }
+        },
+        "au": {
+            "pattern": "au",
+            "phonetic": "ao",
+            "examples": {
+                "Haus": "Hao-s",
+                "Frau": "Phrao",
+                "Baum": "Bao-m"
+            }
+        },
+        "eu_äu": {
+            "pattern": [
+                "eu",
+                "äu"
+            ],
+            "phonetic": "oi",
+            "examples": {
+                "neu": "Noi",
+                "Häuser": "Hoi-xờ",
+                "Deutsch": "Đoi-ch"
+            }
+        }
+    },
+    "long_short_vowels": {
+        "ie": {
+            "pattern": "ie",
+            "phonetic": "ỉ",
+            "guide": "Nguyên âm /i/ kéo dài",
+            "examples": {
+                "sie": "Xỉ",
+                "Liebe": "Lỉ-bờ",
+                "spielen": "Xpỉ-lần"
+            }
+        },
+        "long_vowel_h": {
+            "description": "Nguyên âm + h = nguyên âm dài",
+            "guide": "Nguyên âm dài với thanh",
+            "examples": {
+                "Bahn": "Bả-n",
+                "sehen": "Xê-hần",
+                "Uhr": "U-ờ"
+            }
+        },
+        "short_vowel_double_consonant": {
+            "description": "Nguyên âm + phụ âm đôi = nguyên âm ngắn",
+            "guide": "Nguyên âm ngắn",
+            "examples": {
+                "Bett": "Bét-t",
+                "Mutter": "Mút-tờ",
+                "essen": "Ét-xần"
+            }
+        }
+    },
+    "final_devoicing": {
+        "d_final": {
+            "from": "d",
+            "to": "t",
+            "examples": {
+                "Land": "Lan-t",
+                "Hund": "Hun-t"
+            }
+        },
+        "b_final": {
+            "from": "b",
+            "to": "p",
+            "examples": {
+                "halb": "Halp"
+            }
+        },
+        "g_final": {
+            "from": "g",
+            "to": "k",
+            "examples": {
+                "Tag": "Ta-k",
+                "Weg": "Vê-k"
+            }
+        }
+    },
+    "compound_word_rules": {
+        "short_word_max_chars": 8,
+        "separator_short": "-",
+        "separator_long": "- "
+    }
+}
